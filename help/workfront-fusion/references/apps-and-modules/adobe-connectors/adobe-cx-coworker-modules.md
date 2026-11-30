@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: dbe4560cea79834a0d967cbaf6b98772d8ee09ce
+source-git-commit: 8b2069549b54c6d5fe4f985688df4574da80cb1e
 workflow-type: tm+mt
-source-wordcount: '2153'
-ht-degree: 6%
+source-wordcount: '2447'
+ht-degree: 5%
 ---
 # Adobe CX Enterprise Coworker模組
 
@@ -48,7 +48,7 @@ ht-degree: 6%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -127,16 +127,20 @@ ht-degree: 6%
  <col> 
  <tbody> 
   <tr> 
-   <td>[!UICONTROL Include原始結果] <i> （選用，進階）</i></td> 
+   <td>[！UICONTROL Include原始結果] <i> （選用，進階）</i></td> 
    <td> <p>此選項預設為關閉。 在輸出中包含完整的同事回應。 回應可能包含敏感資訊。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 連線]</td> 
-   <td> <p>Select與您在原始<b>[!UICONTROL 執行提示]</b>執行中所使用的連線相同。</p> </td> 
+   <td> <p>Select與您在原始<b>[！UICONTROL執行提示]</b>執行中所使用的連線相同。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL 任務ID]</td> 
-   <td> <p>對應<b>[!UICONTROL 傳回的工作識別碼執行提示]</b>。 保留為與傳回完全相同的文字。</p> </td> 
+   <td>[！UICONTROL任務ID]</td> 
+   <td> <p>對應<b>[！UICONTROL傳回的工作識別碼執行提示]</b>。 保留為與傳回完全相同的文字。</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[！UICONTROL Workfront執行個體] <i>（選用，進階）</i></td> 
+   <td> <p>Select與您在原始<b>[！UICONTROL中使用的Workfront執行個體執行提示]</b>執行，或對應該執行的<b>[！UICONTROL Workfront執行個體URL]</b>輸出。</p><p>如需詳細資訊，請參閱本文中的<a href="#workfront-instance">Workfront執行個體</a>。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -156,19 +160,23 @@ ht-degree: 6%
    <td> <p>Select您的同事連線。 如需指示，請參閱本文中的<a href="#connect-adobe-cx-coworker-to-workfront-fusion" class="MCXref xref">將Adobe CX Enterprise Coworker連線至Workfront Fusion</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL 使用者提示]</td> 
+   <td>[！UICONTROL使用者提示]</td> 
    <td> <p>輸入您的指示。 您可以使用多行，並對應來自舊模組的資訊。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL 等待完成] <i> （選用，進階）</i></td> 
+   <td>[！UICONTROL Workfront執行個體] <i>（選用，進階）</i></td> 
+   <td> <p>Select您想要同事使用的Workfront執行個體。 將此欄位留空將使用同事的預設內容。</p><p>如需詳細資訊，請參閱本文中的<a href="#workfront-instance">Workfront執行個體</a>。</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[！UICONTROL等待完成] <i> （選用，進階）</i></td> 
    <td> <p>此選項預設為開啟。 如果您希望模組等待工作完成或需要注意，請啟用此選項。 將其關閉以立即傳回初始結果。</p><p>如需詳細資訊，請參閱本文中的<a href="#wait-for-completion">等待完成</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL 確認所有工具動作] <i>（選擇性，進階）</i></td> 
+   <td>[！UICONTROL確認所有工具動作] <i>（選擇性，進階）</i></td> 
    <td> <p>此選項預設為關閉。 如果您希望Co-worker在此執行期間自動核准支援的工具許可權要求，請啟用此選項。 工具可能會修改或刪除資料。</p><p>如需詳細資訊，請參閱本文中的<a href="#confirm-all-tool-actions">確認所有工具動作</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL Include原始結果] <i> （選用，進階）</i></td> 
+   <td>[！UICONTROL Include原始結果] <i> （選用，進階）</i></td> 
    <td> <p>此選項預設為關閉。 如果您希望模組在輸出中包含完整的Co-worker回應，請啟用此選項。 回應可能包含敏感資訊。</p> </td> 
   </tr> 
  </tbody> 
@@ -204,6 +212,18 @@ ht-degree: 6%
 * 限制、重播的請求、登入、問題和其他核准需要手動審查。
 
 
+#### Workfront執行個體
+
+**[!UICONTROL Workfront執行個體]**&#x200B;欄位可讓您選擇Workfront環境同事使用的執行個體，包括連線可用的生產或預覽執行個體。 欄位是&#x200B;**[!UICONTROL 執行提示]**&#x200B;和&#x200B;**[!UICONTROL 取得執行狀態]**&#x200B;中的選擇性進階設定。
+
+* **可用的執行個體：**&#x200B;清單是從所選連線的Adobe設定檔載入。 每個標籤都會顯示例項名稱，並在提供時顯示環境（預覽、生產或中樞）。
+* **空白欄位：**&#x200B;如果您將欄位留空，Co-worker會使用其預設內容。
+* **對應值：**&#x200B;如果您對應值，請使用執行個體的確切HTTPS原點，但不含路徑、查詢引數或尾隨斜線。
+* **無法使用的執行個體：**&#x200B;無效的執行個體，或連線無法再使用的執行個體，會導致模組失敗。 模組不會無訊息地切換到不同的執行個體。
+
+當您檢查工作的狀態時，請使用與原始&#x200B;**[!UICONTROL 相同的連線和相同的Workfront執行個體。執行提示]**&#x200B;執行。 將&#x200B;**[!UICONTROL 的**[!UICONTROL  Workfront執行個體URL ]**輸出對應至**[!UICONTROL &#x200B;取得執行狀態&#x200B;]**，以及**[!UICONTROL &#x200B;工作識別碼&#x200B;]**。]**
+
+
 ## 模組輸出
 
 兩個模組在完成時都會傳回下列資訊，而不會發生錯誤。
@@ -213,36 +233,40 @@ ht-degree: 6%
  <col> 
  <tbody> 
   <tr> 
-   <td role="rowheader">[!UICONTROL 任務ID]</td> 
-   <td> <p>識別任務。 當Co-worker提供立即答案而不建立任務時，這是空的。 使用此值搭配<b>[!UICONTROL Get Execution Status]</b>。</p> </td> 
+   <td role="rowheader">[！UICONTROL任務ID]</td> 
+   <td> <p>識別任務。 當Co-worker提供立即答案而不建立任務時，這是空的。 使用此值搭配<b>[！UICONTROL Get Execution Status]</b>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[!UICONTROL 內容ID]</td> 
+   <td role="rowheader">[！UICONTROL內容ID]</td> 
    <td> <p>識別交談。 這不是繼續交談的輸入。</p><p>如需詳細資訊，請參閱本文中的<a href="#use-previous-answers">使用先前的答案</a>。</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">[！UICONTROL Workfront執行個體URL]</td> 
+   <td> <p>模組使用的Workfront執行個體的URL。 將其對應至<b>[！UICONTROL Get Execution Status]</b>，以針對相同執行個體檢查工作。</p><p>如需詳細資訊，請參閱本文中的<a href="#workfront-instance">Workfront執行個體</a>。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL 狀態]</td> 
    <td> <p>目前的工作狀態。 請參閱本文中的<a href="#task-states" class="MCXref xref">工作狀態</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[!UICONTROL 已完成]</td> 
+   <td role="rowheader">[！UICONTROL已完成]</td> 
    <td> <p>工作完成或同事提供立即回應時為True。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[!UICONTROL 需要注意]</td> 
+   <td role="rowheader">[！UICONTROL需要注意]</td> 
    <td> <p>當同事需要輸入或授權時為True。</p><p>如需詳細資訊，請參閱本文中的<a href="#requests-that-need-attention">需要注意的要求</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[!UICONTROL 最終助理文字]</td> 
+   <td role="rowheader">[！UICONTROL最終助理文字]</td> 
    <td> <p>任務完成時的最終答案。 當任務擱置或需要注意時，這是空的。 完成的回應也可能沒有回應文字。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[!UICONTROL 文字成品（可能包含中繼文字）]</td> 
+   <td role="rowheader">[！UICONTROL文字成品（可能包含中繼文字）]</td> 
    <td> <p>工作期間傳回的文字。 每個專案都可以包含成品ID、名稱和文字。 這些專案不一定是最終答案。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[!UICONTROL 原始結果（選擇加入）]</td> 
-   <td> <p>完整回應。 只有在<b>[!UICONTROL Include原始結果]</b>開啟時才包含此專案。</p> </td> 
+   <td role="rowheader">[！UICONTROL原始結果（選擇加入）]</td> 
+   <td> <p>完整回應。 只有在<b>[！UICONTROL Include原始結果]</b>開啟時才包含此專案。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -273,15 +297,15 @@ ht-degree: 6%
  <tbody> 
   <tr> 
    <td role="rowheader"><code>submitted</code>, <code>working</code></td> 
-   <td> <p>任務擱置中。 <b>[!UICONTROL 已完成]</b>為false。 <b>[!UICONTROL 執行提示]</b>在等待時繼續等待。 否則，請儲存任務ID並稍後檢視。</p> </td> 
+   <td> <p>任務擱置中。 <b>[！UICONTROL已完成]</b>為false。 <b>[！UICONTROL執行提示]</b>在等待時繼續等待。 否則，請儲存任務ID並稍後檢視。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><code>completed</code></td> 
-   <td> <p><b>[!UICONTROL 已完成]</b>為true。 檢閱<b>[!UICONTROL 最終助理文字]</b>和預期的結果。</p> </td> 
+   <td> <p><b>[！UICONTROL已完成]</b>為true。 檢閱<b>[！UICONTROL最終助理文字]</b>和預期的結果。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><code>input-required</code>, <code>auth-required</code></td> 
-   <td> <p>任務需要注意。 <b>[!UICONTROL 已完成]</b>為false且<b>[!UICONTROL 需要注意]</b>為true。 等候停止。 路由結果以供人力檢閱。</p> </td> 
+   <td> <p>任務需要注意。 <b>[！UICONTROL已完成]</b>為false且<b>[！UICONTROL需要注意]</b>為true。 等候停止。 路由結果以供人力檢閱。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><code>failed</code>, <code>canceled</code>, <code>rejected</code></td> 
@@ -357,7 +381,7 @@ AI產生的措辭可能有所不同。 在正確性很重要的地方檢閱結�
   </tr> 
   <tr> 
    <td role="rowheader">狀態檢查失敗</td> 
-   <td> <p>如果錯誤包含接受的工作ID，請使用<b>[!UICONTROL Get Execution Status]</b>調查該工作。 請勿自動重新啟動提示。</p> </td> 
+   <td> <p>如果錯誤包含接受的工作ID，請使用<b>[！UICONTROL Get Execution Status]</b>調查該工作。 請勿自動重新啟動提示。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">執行提示逾時或遺失回應</td> 
@@ -373,5 +397,3 @@ AI產生的措辭可能有所不同。 在正確性很重要的地方檢閱結�
   </tr> 
  </tbody> 
 </table>
-
-<!-- BECKY CHECK ME: Confirm the exact module and field labels in the UI (Run a Prompt, Get Execution Status, User prompt, Wait for completion, Include raw result, Task ID, and the output item names). Also confirm that the module is listed under "Adobe CX Enterprise Coworker" in the app picker. -->

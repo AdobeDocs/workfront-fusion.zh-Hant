@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 628fb65a2bd3aa7ed434cde26a55077d176f67f6
+source-git-commit: e132d1a8d365295c887520dfd1243773dcf61263
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1397'
 ht-degree: 2%
 ---
 # 檢視組織的前瞻分析控制面板
@@ -45,7 +45,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -71,6 +71,10 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 此圖表可讓您檢視組織中使用的作業數目。 您可以選取特定的團隊或案例，並檢視過去一週、一個月或年中的作業。
 * **依作業排名最前的案例**
 此圖表可讓您檢視哪些案例使用最多作業。 您可以選取特定團隊，或檢視過去一天、一週或月的資料。
+* 聯結器的&#x200B;**作業**
+此環圈圖顯示哪些聯結器在選取的時段內執行您組織的大部分作業。 前八個聯結器會個別列出，其餘則群組為**其他**。
+
+  若要檢視聯結器的詳細資訊，請將游標停留在圖表的該區段上。 視窗會顯示聯結器的名稱、運算元及其在總操作中的份額。
 
 <!--
 
@@ -209,7 +213,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
 1. 按一下執行以檢視有關其錯誤的更多詳細資料。
 1. 若要取得錯誤的簡單語言說明，請將游標移至失敗的執行上，然後按一下&#x200B;**[!UICONTROL 說明]**。 如需詳細資訊，請參閱[說明AI](/help/workfront-fusion/manage-scenarios/explain-errors-with-ai.md)的案例錯誤。
-1. 若要重新啟用一或多個在重複失敗後自動停用的案例，請選取執行，然後按一下[啟用]。**&#x200B;**
+1. 若要重新啟用一或多個在重複失敗後自動停用的案例，請選取執行，然後按一下[啟用]。****
 
    >[!NOTE]
    >

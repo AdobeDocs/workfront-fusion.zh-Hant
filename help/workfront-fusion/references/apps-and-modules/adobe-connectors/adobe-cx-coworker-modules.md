@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: dbe4560cea79834a0d967cbaf6b98772d8ee09ce
+source-git-commit: 8b2069549b54c6d5fe4f985688df4574da80cb1e
 workflow-type: tm+mt
-source-wordcount: '2153'
-ht-degree: 6%
+source-wordcount: '2447'
+ht-degree: 5%
 ---
 # Adobe CX Enterprise Coworker模組
 
@@ -138,6 +138,10 @@ ht-degree: 6%
    <td>[!UICONTROL 任務ID]</td> 
    <td> <p>對應<b>[!UICONTROL 傳回的工作識別碼執行提示]</b>。 保留為與傳回完全相同的文字。</p> </td> 
   </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront執行個體] <i>（選用，進階）</i></td> 
+   <td> <p>Select與您在原始<b>[!UICONTROL 中使用的Workfront執行個體執行提示]</b>執行，或對應該執行的<b>[!UICONTROL Workfront執行個體URL]</b>輸出。</p><p>如需詳細資訊，請參閱本文中的<a href="#workfront-instance">Workfront執行個體</a>。</p> </td> 
+  </tr> 
  </tbody> 
 </table>
 
@@ -158,6 +162,10 @@ ht-degree: 6%
   <tr> 
    <td>[!UICONTROL 使用者提示]</td> 
    <td> <p>輸入您的指示。 您可以使用多行，並對應來自舊模組的資訊。</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront執行個體] <i>（選用，進階）</i></td> 
+   <td> <p>Select您想要同事使用的Workfront執行個體。 將此欄位留空將使用同事的預設內容。</p><p>如需詳細資訊，請參閱本文中的<a href="#workfront-instance">Workfront執行個體</a>。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 等待完成] <i> （選用，進階）</i></td> 
@@ -204,6 +212,18 @@ ht-degree: 6%
 * 限制、重播的請求、登入、問題和其他核准需要手動審查。
 
 
+#### Workfront執行個體
+
+**[!UICONTROL Workfront執行個體]**&#x200B;欄位可讓您選擇Workfront環境同事使用的執行個體，包括連線可用的生產或預覽執行個體。 欄位是&#x200B;**[!UICONTROL 執行提示]**&#x200B;和&#x200B;**[!UICONTROL 取得執行狀態]**&#x200B;中的選擇性進階設定。
+
+* **可用的執行個體：**&#x200B;清單是從所選連線的Adobe設定檔載入。 每個標籤都會顯示例項名稱，並在提供時顯示環境（預覽、生產或中樞）。
+* **空白欄位：**&#x200B;如果您將欄位留空，Co-worker會使用其預設內容。
+* **對應值：**&#x200B;如果您對應值，請使用執行個體的確切HTTPS原點，但不含路徑、查詢引數或尾隨斜線。
+* **無法使用的執行個體：**&#x200B;無效的執行個體，或連線無法再使用的執行個體，會導致模組失敗。 模組不會無訊息地切換到不同的執行個體。
+
+當您檢查工作的狀態時，請使用與原始&#x200B;**[!UICONTROL 相同的連線和相同的Workfront執行個體。執行提示]**&#x200B;執行。 將&#x200B;**[!UICONTROL 的**&#x200B;[!UICONTROL &#x200B; Workfront執行個體URL &#x200B;]&#x200B;**輸出對應至**&#x200B;[!UICONTROL &#x200B;取得執行狀態&#x200B;]&#x200B;**，以及**&#x200B;[!UICONTROL &#x200B;工作識別碼&#x200B;]&#x200B;**。]**
+
+
 ## 模組輸出
 
 兩個模組在完成時都會傳回下列資訊，而不會發生錯誤。
@@ -219,6 +239,10 @@ ht-degree: 6%
   <tr> 
    <td role="rowheader">[!UICONTROL 內容ID]</td> 
    <td> <p>識別交談。 這不是繼續交談的輸入。</p><p>如需詳細資訊，請參閱本文中的<a href="#use-previous-answers">使用先前的答案</a>。</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">[!UICONTROL Workfront執行個體URL]</td> 
+   <td> <p>模組使用的Workfront執行個體的URL。 將其對應至<b>[!UICONTROL Get Execution Status]</b>，以針對相同執行個體檢查工作。</p><p>如需詳細資訊，請參閱本文中的<a href="#workfront-instance">Workfront執行個體</a>。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL 狀態]</td> 
@@ -373,5 +397,3 @@ AI產生的措辭可能有所不同。 在正確性很重要的地方檢閱結�
   </tr> 
  </tbody> 
 </table>
-
-<!-- BECKY CHECK ME: Confirm the exact module and field labels in the UI (Run a Prompt, Get Execution Status, User prompt, Wait for completion, Include raw result, Task ID, and the output item names). Also confirm that the module is listed under "Adobe CX Enterprise Coworker" in the app picker. -->

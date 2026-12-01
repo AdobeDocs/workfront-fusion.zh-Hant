@@ -14,9 +14,9 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 818b14eb26bab6d81f95daf1c8c7ee831402c879
+source-git-commit: d0ff8957e8fa6f1871debc7da17255f206918251
 workflow-type: tm+mt
-source-wordcount: '2675'
+source-wordcount: '2703'
 ht-degree: 22%
 ---
 # Jira 模組
@@ -65,7 +65,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 關於 Adobe Workfront Fusion 授權的資訊，請參閱 [Adobe Workfront Fusion 授權](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/license-automation-vs-integration.md)。
 
@@ -101,13 +101,13 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
 >您必須擁有Jira Developer Console的存取權，才能為Jira連線建立和設定OAuth2應用程式。
 
 1. 移至[Jira Developer Console](https://developer.atlassian.com/console.myapps/)。
-1. 在[我的應用程式]區域中，按一下[建立]&#x200B;**&#x200B;**，然後選取[OAuth 2.0整合]&#x200B;**。**
-1. 輸入整合的名稱，同意開發人員條款，然後按一下[建立]。**&#x200B;**
+1. 在[我的應用程式]區域中，按一下[建立]****，然後選取[OAuth 2.0整合]**。**
+1. 輸入整合的名稱，同意開發人員條款，然後按一下[建立]。****
 
    應用程式隨即建立，您就會進入應用程式設定區域。
 1. 按一下左側導覽面板中的&#x200B;**許可權**。
 1. 在[許可權]區域中，找到&#x200B;**Jira API**&#x200B;行。
-1. 按一下Jira API行中的[新增]&#x200B;**&#x200B;**，然後按一下同一行中的[繼續]&#x200B;**&#x200B;**。
+1. 按一下Jira API行中的[新增]****，然後按一下同一行中的[繼續]****。
 1. 啟用下列範圍：
 
    * 檢視Jira問題資料(`read:jira-work`)
@@ -140,7 +140,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
     <tbody> 
      <tr> 
       <td role="rowheader"> <p>連線類型</p> </td> 
-      <td> <p>選取<b>OAuth 2</b>。</p> </td> 
+      <td> <p>Select <b>OAuth 2</b>。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>連線名稱</p> </td> 
@@ -152,7 +152,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
      </tr>
      <tr>
       <td role="rowheader">Jira帳戶型別</td>
-       <td>選取您要連線至Jira Cloud或Jira Datacenter。</td>
+       <td>不論您是要連線至Jira Cloud或Jira Datacenter，皆可使用Select。</td>
      </tr>
      <tr> 
       <td role="rowheader">用戶端 ID</td> 
@@ -168,7 +168,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
      </tr> 
      <tr> 
       <td role="rowheader">API 版本</td> 
-      <td>選取您要此連線連線的Jira API版本。</td> 
+      <td>Select此連線要連線的Jira API版本。</td> 
      </tr> 
     </tbody> 
    </table>
@@ -187,6 +187,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
 >[!IMPORTANT]
 >
 > 若要建立與Jira Cloud的基本連線，您必須擁有Jira API權杖。
+>Jira權杖&#x200B;**必須**&#x200B;至少具有`read:jira-user`範圍才能建立連線。
 >如需取得Jira API Token的指示，請參閱Atlassian檔案中的[管理Atlassian帳戶的API Token](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account)。
 
 
@@ -199,7 +200,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
     <tbody> 
      <tr> 
       <td role="rowheader"> <p>連線類型</p> </td> 
-      <td> <p>選取此連線的<b>基本</b>。</p></td>
+      <td> <p>此連線的Select <b>基本</b>。</p></td>
      </tr> 
      <tr> 
       <td role="rowheader"> <p>連線名稱</p> </td> 
@@ -211,7 +212,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
      </tr>
      <tr>
       <td role="rowheader">Jira帳戶型別</td>
-       <td>選取您要連線至Jira Cloud或Jira Datacenter。</td>
+       <td>不論您是要連線至Jira Cloud或Jira Datacenter，皆可使用Select。</td>
      </tr>
      <tr> 
       <td role="rowheader">電子郵件</td> 
@@ -223,7 +224,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
      </tr> 
      <tr> 
       <td role="rowheader">API 版本</td> 
-      <td>選取您要此連線連線的Jira API版本。</td> 
+      <td>Select此連線要連線的Jira API版本。</td> 
      </tr> 
     </tbody> 
    </table>
@@ -247,7 +248,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
     <tbody> 
      <tr> 
       <td role="rowheader"> <p>連線類型</p> </td> 
-      <td> <p>選取此連線的<b>基本</b>。</p></td>
+      <td> <p>此連線的Select <b>基本</b>。</p></td>
      </tr> 
      <tr> 
       <td role="rowheader"> <p>連線名稱</p> </td> 
@@ -259,7 +260,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
      </tr>
      <tr>
       <td role="rowheader">Jira帳戶型別</td>
-       <td>選取您要連線至Jira Cloud或Jira Datacenter。</td>
+       <td>不論您是要連線至Jira Cloud或Jira Datacenter，皆可使用Select。</td>
      </tr>
      <tr> 
       <td role="rowheader">PAT （個人存取權杖）</td> 
@@ -267,7 +268,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
      </tr> 
      <tr> 
       <td role="rowheader">API 版本</td> 
-      <td>選取您要此連線連線的Jira API版本。</td> 
+      <td>Select此連線要連線的Jira API版本。</td> 
      </tr> 
     </tbody> 
    </table>
@@ -303,13 +304,18 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
 
 此選項用於使用API權杖驗證的Jira服務帳戶。 在&#x200B;**連線型別**&#x200B;欄位中，選取&#x200B;**服務帳戶API Token**。
 
+>[!IMPORTANT]
+>
+>Jira權杖&#x200B;**必須**&#x200B;至少具有`read:jira-user`範圍才能建立連線。
+
+
 1. 在任何Jira模組中，按一下&#x200B;**連線**&#x200B;欄位旁的&#x200B;**新增**。
 1. 在&#x200B;**連線型別**&#x200B;欄位中，選取&#x200B;**服務帳戶API Token**。
 1. 輸入&#x200B;**連線名稱**。
 1. 輸入您Jira執行個體的&#x200B;**服務URL**。
-1. 選取適當的&#x200B;**Jira帳戶型別**。
+1. Select適當的&#x200B;**Jira帳戶型別**。
 1. 輸入Jira服務帳戶的API權杖。
-1. 選取您要此連線使用的&#x200B;**API版本**。
+1. Select您要此連線使用的&#x200B;**API版本**。
 1. 按一下&#x200B;**繼續**&#x200B;以建立連線並返回模組。
 
 ### 建立與Jira的服務帳戶OAuth2連線
@@ -320,10 +326,10 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
 1. 在&#x200B;**連線型別**&#x200B;欄位中，選取&#x200B;**服務帳戶OAuth 2**。
 1. 輸入&#x200B;**連線名稱**。
 1. 輸入您Jira執行個體的&#x200B;**服務URL**。
-1. 選取適當的&#x200B;**Jira帳戶型別**。
+1. Select適當的&#x200B;**Jira帳戶型別**。
 1. 輸入與服務帳戶相關聯之Jira OAuth 2應用程式的&#x200B;**使用者端識別碼**&#x200B;和&#x200B;**使用者端密碼**。
 1. 選擇性地輸入連線所需的任何&#x200B;**其他範圍**。
-1. 選取您要此連線使用的&#x200B;**API版本**。
+1. Select您要此連線使用的&#x200B;**API版本**。
 1. 按一下&#x200B;**繼續**&#x200B;以建立連線並返回模組。
 
 ## Jira模組及其欄位
@@ -350,12 +356,12 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
  <tbody> 
   <tr> 
    <td role="rowheader">Webhook</td> 
-   <td> <p>選取您要用來監視記錄的webhook，或建立新的webhook。 </p> <p>若要建立新的 Webhook：</p> 
+   <td> <p>Select您想要用來觀看記錄或建立新webhook的webhook。 </p> <p>若要建立新的 Webhook：</p> 
     <ol> 
      <li>按一下<strong>新增</strong></li> 
      <li>輸入webhook的名稱。</li> 
-     <li> 選取您要用於webhook的連線。 <p>如需有關將Jira帳戶連線到Workfront Fusion的說明，請參閱本文中的<a href="#connect-jira-software-to-workfront-fusion" class="MCXref xref" data-mc-variable-override="">將Jira連線到Workfront Fusion</a>。</p> </li> 
-     <li> <p>選取您要軟體監視的記錄型別：</p> 
+     <li> Select您要用於webhook的連線。 <p>如需有關將Jira帳戶連線到Workfront Fusion的說明，請參閱本文中的<a href="#connect-jira-software-to-workfront-fusion" class="MCXref xref" data-mc-variable-override="">將Jira連線到Workfront Fusion</a>。</p> </li> 
+     <li> <p>Select您要軟體觀看的記錄型別：</p> 
       <ul> 
        <li>問題</li> 
        <li>註解 </li> 
@@ -364,7 +370,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
        <li>Sprint</li> 
        <li>附件 </li> 
       </ul> </li> 
-     <li>選取將觸發此情境的一或多個事件型別。</li> 
+     <li>Select會觸發此情境的一或多個事件型別。</li> 
      <li>輸入此模組的Jira查詢語言篩選器。<p>如需有關JQL的詳細資訊，請參閱Atlassian說明網站上的<a href="https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-14#:~:text=JQLstandsforJiraQuery,projectmanagers%2Candbusinessusers.">JQL</a>。 </p></li>
      <li>按一下<b>儲存</b>以儲存webhook。 
     </ol> </td> 
@@ -419,7 +425,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td> <p>選取您要模組建立的記錄型別。</p> 
+   <td> <p>Select您要模組建立的記錄型別。</p> 
     <ul> 
      <li>附件</li> 
      <li>註解</li> 
@@ -490,7 +496,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td> <p>選取您要模組刪除的記錄型別。 </p> 
+   <td> <p>Select您要模組刪除的記錄型別。 </p> 
     <ul> 
      <li>註解</li> 
      <li>問題</li> 
@@ -543,7 +549,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td> <p>選取您希望模組讀取的Jira記錄型別。</p> 
+   <td> <p>Select您希望模組讀取的Jira記錄型別。</p> 
     <ul> 
      <li>附件</li> 
      <li>註解</li> 
@@ -559,7 +565,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
   </tr> 
   <tr> 
    <td role="rowheader">輸出</td> 
-   <td>選取您要接收的輸出。 根據「記錄型別」欄位中選取的記錄型別，可使用輸出選項。</td> 
+   <td>Select您想要收到的輸出。 根據「記錄型別」欄位中選取的記錄型別，可使用輸出選項。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">（記錄型別） ID</td> 
@@ -582,7 +588,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td> <p>選取您要模組更新的記錄型別。 當您選取記錄型別時，該記錄型別專屬的其他欄位會出現在模組中。</p> 
+   <td> <p>Select您要模組更新的記錄型別。 當您選取記錄型別時，該記錄型別專屬的其他欄位會出現在模組中。</p> 
     <ul> 
      <li>註解</li> 
      <li>問題</li> 
@@ -641,7 +647,7 @@ Jira聯結器可用於Jira Cloud和Jira Data Server。
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td> <p>選取您要模組搜尋的記錄型別。 當您選取記錄型別時，該記錄型別專屬的其他欄位會出現在模組中。</p> 
+   <td> <p>Select您要模組搜尋的記錄型別。 當您選取記錄型別時，該記錄型別專屬的其他欄位會出現在模組中。</p> 
     <ul> 
      <li>問題</li> 
      <li>專案</li> 

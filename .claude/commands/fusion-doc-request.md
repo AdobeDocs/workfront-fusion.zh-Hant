@@ -1,13 +1,15 @@
 ---
 name: fusion-doc-request
 description: 處理來自的Fusion檔案請求 #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: 17a2d521197e676e41b4b899f7be142430a18c2f
+source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
 workflow-type: tm+mt
-source-wordcount: '1704'
+source-wordcount: '1927'
 ht-degree: 0%
 ---
 
 # Fusion檔案要求
+
+這是命令(`.claude/commands/fusion-doc-request.md`)，不是技能。 當使用者指向時，請閱讀此檔案並直接關注它。
 
 處理`#fusion-documentation` Slack頻道中張貼的循環「來自{person}的新檔案請求」模式：讀取請求、更新檔案，然後在用於先前每種此類請求的相同Workfront自訂表單上建立追蹤任務。
 
@@ -31,6 +33,8 @@ ht-degree: 0%
 
 如果要求連結至具有完整規格的Confluence Wiki頁面，請先擷取該頁面(`get_wiki_content`)，然後再撰寫檔案。 請勿僅仰賴Slack摘要來取得技術細節（確切的欄位名稱、步驟、UI標籤），請在連結時從Wiki規格提取這些內容。
 
+如果請求指出功能的運作方式與其他現有功能相同，或應像其他現有功能一樣記錄（例如「與Azure DevOps和SharePoint的應用程式API連線相同」），請閱讀分支上的這些同層級文章，並為這些文章建立新檔案的模型。 請勿前往Wiki索取此資訊；Wiki聯結器可能無法使用(401)。
+
 如果請求改為連結到非Confluence次要來源（例如Experience League社群貼文、支援文章、AI產生的摘要）而不是權威規格，您可能會使用它來填入Slack文字缺少的技術細節，但將其視為低於Slack請求本身的信賴度。 當它與Slack文字衝突或新增時（相同按鈕/欄位的不同名稱，Slack中完全未提及的細節），請勿無訊息地選擇一個 — 使用Slack請求的措辭作為主要來源寫入檔案，並根據步驟3中的指南在HTML註解內標示差異（例如`<!-- BECKY CHECK ME: Slack calls this "Activate," but the linked community post calls it "Reactivate" - confirm against the live UI. -->`）。
 
 ## 步驟2：建立請求的分支
@@ -41,9 +45,9 @@ ht-degree: 0%
 
 為分支`becky-{short-kebab-case-description}`命名（衍生自&#x200B;**功能標題**） — 第一個字必須是`becky`，符合此存放庫的現有分支慣例（例如`becky-webhook-update`、`becky-storage-beta-sos`）。 簡短 — 幾個字，不是完整的標題。
 
-如果工作樹狀結構不乾淨（來自不相關工作的未認可變更），請停止並告訴使用者，而不是將其分支。
+如果工作樹狀結構不乾淨（來自不相關工作的未認可變更），請停止並告訴使用者，而不是將其分支。 在Windows上，行尾的差異會讓幾乎所有檔案在`git status`中看起來都經過修改。 在判定樹狀結構不乾淨之前，請檢查`git diff --ignore-cr-at-eol --stat`是否有真正的變更，且不要將行尾雜訊視為不相關的工作。
 
-此技能會建立並認可分支，但不會推送分支或開啟提取請求，除非使用者另外要求您，否則請將其留給使用者。
+此技能絕對不會認可、推播或開啟提取請求。 使用者會檢閱變更，並自行完成所有變更。
 
 ## 步驟3：更新檔案
 
@@ -55,7 +59,9 @@ ht-degree: 0%
   - 產品區域的主要導覽檔案（例如`help/workfront-fusion/TOC.md`） — 這是實際驅動已發佈導覽樹狀結構的專案。
   - 任何內容中的子索引/登陸頁面也會連結至此類文章（例如，新聯結器模組頁面的`apps-and-modules-toc.md`）。
     明確檢查兩者，並確認新專案位於相同的清單中、位於相同的巢狀層級，因為其最接近的同層級文章位於每個檔案中 — 請勿假設將其新增至一個會遮蓋另一個專案。
-* 讓分支上的檔案變更保持未認可。 請勿在此技能中執行`git commit` （或`git add`） — 使用者在檢閱變更後，在準備就緒後進行認可。 只有當使用者明確要求您時，才提交。
+* 讓分支上的檔案變更保持未認可。 絕對不要執行`git commit`或`git add`，即使要求中間工作「完成」 — 使用者在檢閱變更後認可。
+* 此存放庫中的現有文章使用CRLF行結尾。 編輯時，保留CRLF。 `Edit`工具可能無法比對CRLF檔案中的多行文字，因此請使用指令碼進行變更（例如Python，讀取和寫入位元組並將`\n`轉換為`\r\n`），然後使用`git diff --ignore-cr-at-eol --stat`確認僅變更了預期的行。
+* 如果使用者分享UI熒幕擷圖，例如連線對話方塊，請使用該熒幕擷圖確認確切的標籤和欄位，並解析開啟的`BECKY CHECK ME`標幟。 這僅是參考資料，不會進入文章。
 
 ## 步驟4：建立Workfront工作
 
@@ -92,6 +98,8 @@ ht-degree: 0%
 1. 首先改用簡短的`description`建立任務：功能標題、預計發行日期、需求公告、請求的一行摘要、指出完整請求文字已發佈為任務上的第一個註解的備註，以及Slack對話串連結。
 1. 接著，透過`comment-stream_create_comment` （`objectCode` `task`，`objectID`新任務的ID），將完整、逐字的Slack訊息文字（所有範本欄位，而非轉譯）張貼為新建立之任務的註解 — 此工具沒有可比較的長度限制。 同時包含`content` （純文字）和`contentHTML` （以標題/清單建構，而不只是空的`<p>`標籤）。
 
+`DE:Release notes`欄位的版本注意事項措辭：以使用者權益開始說明，格式為「到{benefit}，我們有{change}」。 例如，「為了防止您的整合在某人離開您的公司時中斷，我們已新增……」。
+
 `DE:Release notes`欄位的發行說明格式。 一律從`***FUSION***`開始於自己的行，然後是空白行，然後是標題 — 這會一目瞭然地將附註標籤為屬於Fusion （與核心Workfront相反）：
 
 ```markdown
@@ -110,7 +118,7 @@ For more information, see [{Article title}](/help/workfront-fusion/{path-to-arti
 
 簡單報告：
 
-* 您建立的分支（在本機認可、未推送，且未開啟提取請求 — 根據步驟2）。
+* 您處理的分支（沒有任何已認可、已推送或已開啟的提取請求 — 步驟2）。
 * 您變更了哪些doc檔案以及新增了哪些內容。
 * 已變更的文章會列在任務的`Articles to update`欄位中。
 * 您在任務的`Documentation Branch`欄位中輸入的分支名稱。

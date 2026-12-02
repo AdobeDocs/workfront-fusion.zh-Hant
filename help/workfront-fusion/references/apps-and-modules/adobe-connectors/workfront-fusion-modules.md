@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 06b6c3b3a37d2b66eae61951ffc0aaf558d1b180
+source-git-commit: 402f620bfda24f5fbda4d53a4e00e9d3cc3d2d70
 workflow-type: tm+mt
-source-wordcount: '1806'
-ht-degree: 17%
+source-wordcount: '1843'
+ht-degree: 16%
 ---
 # Workfront Fusion模組
 
@@ -120,7 +120,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">觀看</td> 
-   <td>Select您要模組留意的變更型別。</td> 
+   <td><p>Select您要模組留意的變更型別：</p><ul><li><b>僅限新記錄</b>：建立記錄時啟動此情境。</li><li><b>僅更新記錄</b>：更新現有記錄時啟動此案例。</li><li><b>新增和更新的記錄</b>：在建立或更新記錄時啟動此情境。</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
@@ -222,7 +222,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td> 選取您要刪除的記錄型別。 </td> 
+   <td> Select您要刪除的記錄型別。 </td> 
   </tr> 
   <tr> 
    <td role="rowheader">其他欄位</td> 
@@ -245,11 +245,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td>選取您要傳回清單的記錄型別。</td> 
+   <td>Select您要傳回清單的記錄型別。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">欄位</td> 
-   <td>選取要包含在結果中的任何欄位。</td> 
+   <td>Select任何您想包含在結果中的欄位。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">屬性</td> 
@@ -265,11 +265,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">排序依據</td> 
-   <td>選取您要依據排序結果的欄位。</td> 
+   <td>Select您想要排序結果的欄位。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>選取您要以遞增或遞減方式排序結果。</td> 
+   <td>Select是否要以遞增或遞減順序排序結果。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -288,7 +288,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">記錄類型</td> 
-   <td> 選取您要刪除的記錄型別。 </td> 
+   <td> Select您要刪除的記錄型別。 </td> 
   </tr> 
   <tr> 
    <td role="rowheader">其他欄位</td> 
@@ -359,11 +359,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">排序依據</td> 
-   <td>選取您要依據排序結果的欄位。</td> 
+   <td>Select您想要排序結果的欄位。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>選取您要以遞增或遞減方式排序結果。</td> 
+   <td>Select是否要以遞增或遞減順序排序結果。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -492,11 +492,11 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td role="rowheader">排序依據</td> 
-   <td>選取您要依據排序結果的欄位。</td> 
+   <td>Select您想要排序結果的欄位。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>選取您要以遞增或遞減方式排序結果。</td> 
+   <td>Select是否要以遞增或遞減順序排序結果。</td> 
   </tr> 
  </tbody> 
 </table>

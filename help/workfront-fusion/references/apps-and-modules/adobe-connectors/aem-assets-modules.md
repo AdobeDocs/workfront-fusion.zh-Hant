@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 21dd35cc2e766e508763ad8cc784803d9b6a4f8f
 workflow-type: tm+mt
-source-wordcount: '3825'
-ht-degree: 99%
+source-wordcount: '4406'
+ht-degree: 87%
 ---
 # Adobe Experience Manager Assets 模組
 
@@ -68,7 +68,7 @@ ht-degree: 99%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 關於 Adobe Workfront Fusion 授權的資訊，請參閱 [Adobe Workfront Fusion 授權](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/license-automation-vs-integration.md)。
 
@@ -79,7 +79,7 @@ ht-degree: 99%
 * 您必須具備 Adobe Experience Manager Assets 帳戶才能使用這些模組。
 * 您必須在 Adobe Developer Console 中設定伺服器對伺服器流程。
 
-  關於在 Adobe Developer Console 中設定伺服器對伺服器流程的說明，請參閱[為伺服器端 API 產生存取權杖](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html?lang=zh-Hant#the-server-to-server-flow)。
+  關於在 Adobe Developer Console 中設定伺服器對伺服器流程的說明，請參閱[為伺服器端 API 產生存取權杖](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html#the-server-to-server-flow)。
 * 您的 Adobe Experience Manager 技術帳戶必須擁有寫入權限。
 
   關於將寫入權限新增至您的 Adobe Experience Manager 技術帳戶的說明，請參閱 Adobe Experience Manager 文件中的[服務認證](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/getting-started-with-aem-headless/authentication/service-credentials)。
@@ -111,15 +111,21 @@ Adobe Experience Manager Assets 連接器會使用以下項目：
 
      此設定需要取自 Adobe Admin Console 的資訊。
 
-   * **AEM Assets Basic (Adobe Managed Services)**
+   * **AEM Assets Basic**
 
-     此設定需要使用者名稱和密碼。
+     此設定適用於Adobe Managed Services，使用者名稱和密碼為必填。
+
+   * **AEM Assets伺服器對伺服器**
+
+     此設定需要從AEM Developer Console取得OAuth伺服器對伺服器憑證。
 
 3. 針對您正在連立的連線類型填寫相關欄位。
 
    若為 AEM Assets as a Cloud Service，請參閱[設定 AEM Assets as a Cloud Service 的連線](#configure-the-connection-for-aem-assets-as-a-cloud-service)。
 
-   若為 AEM Assets Basic (Adobe Managed Services)，請參閱[設定 AEM Assets Basic 的連線](#configure-the-connection-for-aemassets-basic-adobe-managed-services)。
+   若為AEM Assets Basic，請參閱[設定AEM Assets Basic的連線](#configure-the-connection-for-aemassets-basic-adobe-managed-services)。
+
+   若為AEM Assets伺服器對伺服器，請參閱[設定AEM Assets伺服器對伺服器的連線](#configure-the-connection-for-aem-assets-server-to-server)。
 
 4. 按一下「**繼續**」，儲存連線並返回模組。
 
@@ -130,7 +136,7 @@ Adobe Experience Manager Assets 連接器會使用以下項目：
 >
 >* 要填入這些欄位的資訊是在 Adobe Developer Console 上設定伺服器對伺服器流程的過程中產生的。 您可以在設定過程中產生的服務認證 JSON 檔案中找到這些值。
 >
->   關於在 Adobe Developer Console 上設定伺服器對伺服器流程的說明，請參閱[為伺服器端 API 產生存取權杖](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html?lang=zh-Hant#the-server-to-server-flow)。
+>   關於在 Adobe Developer Console 上設定伺服器對伺服器流程的說明，請參閱[為伺服器端 API 產生存取權杖](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/developing/generating-access-tokens-for-server-side-apis.html#the-server-to-server-flow)。
 >
 >* 您的 Adobe Experience Manager 技術帳戶必須擁有寫入權限。
 >
@@ -187,6 +193,10 @@ Adobe Experience Manager Assets 連接器會使用以下項目：
                   <td role="rowheader">驗證 URL</td>
                   <td>輸入此帳戶的驗證 URL。</td>
               </tr>
+              <tr>
+                  <td role="rowheader">信任的CA憑證(PEM)</td>
+                  <td>選填。 按一下<b>顯示進階設定</b>以顯示此欄位。 如果您的Adobe Experience Manager伺服器使用來自私人憑證授權單位的憑證或自我簽署憑證，請使用此專案。 如需指示，請參閱<a href="#trusted-ca-certificate-pem">信任的CA憑證(PEM)</a>。</td>
+              </tr>
           </tbody>
       </table>
 
@@ -215,8 +225,101 @@ Adobe Experience Manager Assets 連接器會使用以下項目：
                 <td role="rowheader">密碼</td>
                 <td>輸入此連線使用的 AEM Assets 帳戶的密碼。</td>
             </tr>
+            <tr>
+                <td role="rowheader">信任的CA憑證(PEM)</td>
+                <td>選填。 按一下<b>顯示進階設定</b>以顯示此欄位。 如果您的Adobe Experience Manager伺服器使用來自私人憑證授權單位的憑證或自我簽署憑證，請使用此專案。 如需指示，請參閱<a href="#trusted-ca-certificate-pem">信任的CA憑證(PEM)</a>。</td>
+            </tr>
         </tbody>
     </table>
+
+### 設定AEM Assets伺服器對伺服器的連線 {#configure-the-connection-for-aem-assets-server-to-server}
+
+您可以在下列模組中使用「伺服器對伺服器」連線：
+
+* 完成上傳
+* 複製資料夾或資產
+* 建立記錄
+* 刪除資料夾、資產或轉譯
+* 取得資料夾清單
+* 取得預先簽署的儲存空間
+* 啟動上傳
+* 移動資料夾或資產
+* 更新記錄
+* 上傳資產
+
+>[!NOTE]
+>
+>在模組中選取伺服器對伺服器連線不會授與其他AEM許可權。 技術帳戶仍需要存取相關的環境、資料夾和操作。
+
+<table style="table-layout:auto"> 
+        <col/>
+        <col/>
+        <tbody>
+            <tr>
+                <td role="rowheader">連線名稱</td>
+                <td>輸入此連線的名稱。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">不含結尾斜線的執行個體 URL</td>
+                <td>輸入 Adobe Experience Manager 執行個體的 URL。 請勿在 URL 的結尾包含斜線 <code>/</code>。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">帳戶詳細資訊填寫選項</td>
+                <td>
+                    <p>Select您要如何提供認證：</p>
+                    <ul>
+                        <li><p><b>提供JSON</b>：將認證貼上為JSON。</p></li>
+                        <li><p><b>手動輸入</b>：在它自己的欄位中輸入每個值。</p></li>
+                    </ul>
+                    <p>您手動設定的現有連線仍可繼續運作。</p>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">採用 JSON 格式的技術帳戶詳細資訊</td>
+                <td>
+                    <p>如果提供JSON，請在建立使用者端密碼時，貼上從AEM Developer Console下載的OAuth伺服器對伺服器憑證。 Workfront Fusion接受包裝在<code>integration</code>物件中的原始JSON或JSON。</p>
+                    <p>JSON必須包含下列專案：</p>
+                    <ul>
+                        <li><p>IMS端點主機名稱</p></li>
+                        <li><p>OAuth範圍</p></li>
+                        <li><p>技術帳戶使用者端ID</p></li>
+                        <li><p>使用者端密碼值。 請使用值，而非密碼的ID。</p></li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">用戶端 ID</td>
+                <td>如果手動輸入詳細資料，請從AEM Developer Console輸入技術帳戶使用者端ID。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">用戶端密碼</td>
+                <td>如果手動輸入詳細資料，請從AEM Developer Console輸入使用者端密碼值。 輸入值，而不是密碼的ID。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">範圍</td>
+                <td>如果手動輸入詳細資料，請輸入連線的OAuth範圍。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">信任的CA憑證(PEM)</td>
+                <td>選填。 按一下<b>顯示進階設定</b>以顯示此欄位。 如果您的Adobe Experience Manager伺服器使用來自私人憑證授權單位的憑證或自我簽署憑證，請使用此專案。 如需指示，請參閱<a href="#trusted-ca-certificate-pem">信任的CA憑證(PEM)</a>。</td>
+            </tr>
+        </tbody>
+    </table>
+
+### 信任的CA憑證(PEM) {#trusted-ca-certificate-pem}
+
+AEM Assets as a Cloud Service、AEM Assets Basic和AEM Assets伺服器對伺服器連線都有選用的進階欄位，**受信任的CA憑證(PEM)**。 它可讓您信任私人憑證授權單位或自我簽署的AEM伺服器憑證。 如果您使用內部部署Adobe Experience Manager伺服器，此功能會很有用。
+
+若要使用此欄位：
+
+* 貼上完整的公用PEM憑證，包括其`BEGIN CERTIFICATE`和`END CERTIFICATE`行。
+* 若要信任多個憑證（例如根CA和中間CA），請將它們貼到相同欄位中。
+* 絕對不要提供私密金鑰。
+* 如果您的伺服器使用一般公開信任的憑證，請將此欄位留空。
+
+>[!NOTE]
+>
+>憑證驗證保持啟用狀態。 伺服器憑證必須有效、未過期，且符合執行個體URL中的主機名稱。 提供憑證不會略過網路允許清單、驗證或AEM許可權。
 
 
 ## Adobe Experience Manager Assets 模組及其欄位

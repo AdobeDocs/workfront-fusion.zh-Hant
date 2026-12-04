@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 850372a59529141a31a1a55035c55a3e506e69fb
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '516'
+source-wordcount: '517'
 ht-degree: 20%
 ---
 # 解決「中斷」指示詞所處理的錯誤
@@ -47,7 +47,7 @@ ht-degree: 20%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -58,7 +58,7 @@ ht-degree: 20%
 您也可以設定情境，透過重新執行情境來自動處理不完整的執行。 若要設定模組以處理未完成的執行：
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要新增因應措施的案例。
+1. Select是您想要新增因應措施的案例。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 按一下&#x200B;**流量控制**&#x200B;圖示![流量控制](assets/flow-control-icon.png)並選取&#x200B;**中斷**。
 1. 在Break模組內，啟用&#x200B;[!UICONTROL **自動完成執行**]&#x200B;選項。
@@ -82,4 +82,4 @@ ht-degree: 20%
 
 ## 資源
 
-如需詳細資訊，請參閱「設定案例設定」一文中的[允許儲存不完整的執行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)。
+如需詳細資訊，請參閱「設定案例設定」一文中的[允許儲存不完整的執行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)。

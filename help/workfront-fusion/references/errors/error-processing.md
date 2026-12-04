@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '1227'
+source-wordcount: '1228'
 ht-degree: 8%
 ---
 # 錯誤類型
@@ -53,7 +53,7 @@ Adobe Workfront Fusion會區分幾種基本錯誤型別。 錯誤的型別會決
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -71,7 +71,7 @@ Adobe Workfront Fusion會區分幾種基本錯誤型別。 錯誤的型別會決
     如需不完整執行的詳細資訊，請參閱[檢視並解決不完整的執行](/help/workfront-fusion/manage-scenarios/view-and-resolve-incomplete-executions.md)。
   * 如果停用此選項，則案例的執行會以錯誤結束，然後是復原階段。 Workfront Fusion接著會不斷嘗試以遞增的時間間隔重新執行案例。 如果所有嘗試都失敗，Workfront Fusion會停用該案例。
 
-  如需「允許儲存未完成的執行」設定的詳細資訊，請參閱「設定案例設定」一文中的[允許儲存未完成的執行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)。
+  如需「允許儲存未完成的執行」設定的詳細資訊，請參閱「設定案例設定」一文中的[允許儲存未完成的執行](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)。
 
 ### 增加時間間隔
 

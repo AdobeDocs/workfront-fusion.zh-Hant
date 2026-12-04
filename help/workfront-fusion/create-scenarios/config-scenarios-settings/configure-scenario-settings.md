@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '1757'
-ht-degree: 5%
+source-wordcount: '1950'
+ht-degree: 4%
 ---
 # 設定情境設定
 
@@ -50,7 +50,7 @@ ht-degree: 5%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -146,7 +146,25 @@ ht-degree: 5%
 
 ### [!UICONTROL 自動認可]
 
-[!UICONTROL 自動認可]設定會套用至交易，並定義處理案例的方式。 如果開啟自動認可選項，每個模組上的認可階段會在完成作業階段後立即開始。 停用「自動提交」選項時，在所有模組執行作業之前，不會發生任何提交（這是預設模式）。
+[!UICONTROL 自動認可]設定會套用至交易，並定義案例的處理方式。 新案例的預設值為開啟此設定。
+
+* **於：**&#x200B;每個模組的認可階段會在該模組的作業階段完成後立即開始。 資料會立即認可，且在發生錯誤時無法還原。
+* **關閉：**&#x200B;在案例中所有模組的作業階段完成之前，不會發生認可。
+
+並非每個模組都支援交易性。 只有標示為「ACID」的模組才支援交易。
+
+當您需要所有模組在認可任何變更之前都成功時，請關閉[!UICONTROL 自動認可]。 例如，當後續模組中的失敗應復原先前模組所做的變更時，請將其關閉。
+
+若要瞭解認可設定如何影響失敗的執行，請參閱[[!UICONTROL 認可觸發程式最後]](#commit-trigger-last)及[[!UICONTROL 允許儲存未完成的執行]](#allow-storing-of-incomplete-executions)。
+
+### [!UICONTROL 最後認可觸發程式]
+
+[!UICONTROL 認可觸發程式最後]個設定會控制觸發程式模組認可的時間。 新案例的預設值為開啟此設定。
+
+* **於：**&#x200B;觸發程式只會在其他案例執行成功後認可。 如果模組失敗，則觸發器不會認可，因此會在下次執行時再次擷取失敗的專案。
+* **關閉：**&#x200B;觸發程式在執行中較早認可。 稍後在執行中失敗的專案可能會略過，恕不另行通知。
+
+除非您有特定原因要關閉[!UICONTROL 認可觸發程式，否則請保持最後]開啟。 例如，在重新處理失敗的專案時，將其關閉，會導致重複的副作用。
 
 ### 最大週期數
 
@@ -230,7 +248,7 @@ Workfront >監看記錄模組中的最大週期數設為`10`。
 
 此變更立即生效。 您不需要儲存情境。
 
-當暫存偵錯記錄檔開啟時，設定會顯示其持續開啟的時間或剩餘的執行次數。 若要在此之前停止收集要求與回應詳細資料，請按一下[關閉]。**&#x200B;**
+當暫存偵錯記錄檔開啟時，設定會顯示其持續開啟的時間或剩餘的執行次數。 若要在此之前停止收集要求與回應詳細資料，請按一下[關閉]。****
 
 當時間或執行次數用完時，偵錯記錄會自動關閉。 每次執行都會計數，包括找不到新資料的排程執行。
 

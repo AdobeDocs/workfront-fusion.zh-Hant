@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1744'
+source-wordcount: '1780'
 ht-degree: 8%
 ---
 # 將多個情境鏈結在一起
@@ -33,6 +33,8 @@ ht-degree: 8%
 當父案例等待子案例傳回資料時，該時間不會計入父案例的逾時。 例如，父案例會呼叫5個子案例，每個案例需要10分鐘執行，總共為50分鐘。 父情境中的模組本身需要15分鐘才能執行。 即使總共已超過65分鐘（超過40分鐘的逾時限制），父情境也不會逾時。
 
 如需Fusion效能護欄（包括逾時）的詳細資訊，請參閱[Fusion效能護欄](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md)。
+
+如需有關使用鏈結情境來加速處理（包括開火、忘記和散開）的資訊，請參閱「加速情境」一文中的[鏈結：等待或開火並忘記](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)和[散開到子情境](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fan-out-to-child-scenarios)。
 
 如需設定鏈結模組的說明，請參閱[鏈結模組](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)。
 

@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1355'
 ht-degree: 9%
 ---
 # 即時觸發器(webhook)
@@ -65,7 +65,7 @@ ht-degree: 9%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -108,7 +108,7 @@ ht-degree: 9%
 
 ![排程設定](assets/schedule-setting.png)
 
-選取`Immediately`以在Workfront Fusion收到來自服務的新事件時立即執行案例。 這些事件會立即傳送到佇列中，然後在案例中一次處理一個，順序與接收資料的順序相同。
+Select `Immediately`會在Workfront Fusion收到來自服務的新事件時立即執行案例。 這些事件會立即傳送到佇列中，然後在案例中一次處理一個，順序與接收資料的順序相同。
 
 當案例執行時，系統會計算佇列中等待的擱置事件總數，而案例執行的週期與擱置事件的數量相同，每個週期會處理一個事件。
 
@@ -177,6 +177,8 @@ Workfront Fusion 會儲存 Webhook 承載長達 30 天。 在建立webhook裝載
 ## 自訂Webhook
 
 您可以建立自己的Webhook。 如需詳細資訊，請參閱[Webhooks](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md)。
+
+如需有關在子情境中呼叫自訂webhook以及父情境是否等待回應的資訊，請參閱文章「加速情境」中的[使用HTTP呼叫子情境](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#call-a-child-scenario-with-http)。
 
 ## 資源
 

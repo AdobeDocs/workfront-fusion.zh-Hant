@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 15%
+source-wordcount: '636'
+ht-degree: 14%
 ---
 # [!UICONTROL 迭代器]模組
 
@@ -48,7 +48,7 @@ ht-degree: 15%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -57,6 +57,8 @@ ht-degree: 15%
 一般疊代器模組有一個欄位，[!UICONTROL 陣列]欄位。 此欄位包含要轉換或分割為個別套裝的陣列。
 
 ![設定迭代器](assets/set-up-iterator.jpg)
+
+如需有關疊代器和彙總器如何影響案例速度的資訊，請參閱加速案例文章中的[疊代器和彙總](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)。
 
 其他聯結器可能包含該迭代器特定的迭代器模組。 這些內含Source模組欄位，可讓您選取輸出您要疊代之陣列的模組。
 

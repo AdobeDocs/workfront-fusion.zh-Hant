@@ -3,9 +3,9 @@ user-guide-title: Adobe Workfront Fusion 文件
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 使用文件、教學課程和其他資源，了解如何在您的組織中實作並有效使用 Adobe Workfront Fusion。
 nudge: true
-source-git-commit: d8a4d29bc8884fe565350cd270f87744e6764ecb
+source-git-commit: b019326033b723009e641739eeecbab4ce70df57
 workflow-type: tm+mt
-source-wordcount: '2877'
+source-wordcount: '2880'
 ht-degree: 45%
 ---
 
@@ -266,6 +266,7 @@ ht-degree: 45%
   * 規劃情境 {#plan-a-scenario}
     * [規劃情境：文章索引](/help/workfront-fusion/create-scenarios/plan-a-scenario/plan-a-scenario-toc.md)
     * [將多個情境鏈結在一起](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)
+    * [加速案例](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md)
     * [情境規劃常見問題](/help/workfront-fusion/create-scenarios/plan-a-scenario/faq.md)
     * [影片概觀](/help/workfront-fusion/create-scenarios/plan-a-scenario/fusion-basics-videos.md)
     * [建立情境的工作流程](/help/workfront-fusion/create-scenarios/plan-a-scenario/create-a-scenario-workflow.md)
@@ -331,7 +332,7 @@ ht-degree: 45%
   * [將模組移至鏈結](/help/workfront-fusion/manage-scenarios/move-modules-to-a-chain.md)
   * [檢視執行中情境的資料流程](/help/workfront-fusion/manage-scenarios/view-scenario-data-flow.md)
   * [檢視 Webhook 的佇列](/help/workfront-fusion/manage-scenarios/view-webhook-queue.md)
-  * {hide-from-toc}[Workfront Fusion中的AI小幫手](/help/workfront-fusion/manage-scenarios/fusion-ai-assistant.md)
+  * Workfront Fusion中的{hide-from-toc}[AI小幫手](/help/workfront-fusion/manage-scenarios/fusion-ai-assistant.md)
   * [執行情境評分專家](/help/workfront-fusion/manage-scenarios/run-scenario-scoring.md)
   * [刪除情境元素](/help/workfront-fusion/manage-scenarios/delete-scenario-elements.md)
   * [從案例區域管理案例](/help/workfront-fusion/manage-scenarios/manage-scenarios-from-list.md)

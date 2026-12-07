@@ -12,9 +12,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1950'
+source-wordcount: '2005'
 ht-degree: 4%
 ---
 # 設定情境設定
@@ -50,7 +50,7 @@ ht-degree: 4%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -102,6 +102,8 @@ ht-degree: 4%
 >[!NOTE]
 >
 >在下一個裝載開始之前，每個裝載都會經過處理，因此會有自動處理延遲。
+
+循序處理將案例限製為一次一個背景工作，這會減慢其速度。 如需詳細資訊，請參閱加速案例一文中的[循序處理](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-processing)。
 
 **未完成的執行**：如果同時啟用「未完成的執行」，如果案例執行期間發生錯誤，則案例會暫停。 接著會發生下列其中一項：
 
@@ -214,6 +216,8 @@ Workfront >監看記錄模組中的最大週期數設為`10`。
 
 >[!ENDSHADEBOX]
 
+如需使用具有循序處理的最大週期數來控制案例執行速度的資訊，請參閱加速案例一文中的[循序批次](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-batching)。
+
 ### 連續錯誤數
 
 定義停用情境執行之前的連續執行嘗試次數上限（不包括`DataError`、`DuplicateDataError`、`ModuleTimeoutError`和`ConnectionError`）。
@@ -248,7 +252,7 @@ Workfront >監看記錄模組中的最大週期數設為`10`。
 
 此變更立即生效。 您不需要儲存情境。
 
-當暫存偵錯記錄檔開啟時，設定會顯示其持續開啟的時間或剩餘的執行次數。 若要在此之前停止收集要求與回應詳細資料，請按一下[關閉]。**&#x200B;**
+當暫存偵錯記錄檔開啟時，設定會顯示其持續開啟的時間或剩餘的執行次數。 若要在此之前停止收集要求與回應詳細資料，請按一下[關閉]。****
 
 當時間或執行次數用完時，偵錯記錄會自動關閉。 每次執行都會計數，包括找不到新資料的排程執行。
 

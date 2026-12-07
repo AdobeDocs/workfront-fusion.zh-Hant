@@ -12,9 +12,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1950'
+source-wordcount: '2005'
 ht-degree: 4%
 ---
 # 設定情境設定
@@ -102,6 +102,8 @@ ht-degree: 4%
 >[!NOTE]
 >
 >在下一個裝載開始之前，每個裝載都會經過處理，因此會有自動處理延遲。
+
+循序處理將案例限製為一次一個背景工作，這會減慢其速度。 如需詳細資訊，請參閱加速案例一文中的[循序處理](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-processing)。
 
 **未完成的執行**：如果同時啟用「未完成的執行」，如果案例執行期間發生錯誤，則案例會暫停。 接著會發生下列其中一項：
 
@@ -213,6 +215,8 @@ Workfront >監看記錄模組中的最大週期數設為`10`。
 如需此頁面的詳細資訊，請參閱[案例詳細資料](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-details.md)。
 
 >[!ENDSHADEBOX]
+
+如需使用具有循序處理的最大週期數來控制案例執行速度的資訊，請參閱加速案例一文中的[循序批次](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-batching)。
 
 ### 連續錯誤數
 

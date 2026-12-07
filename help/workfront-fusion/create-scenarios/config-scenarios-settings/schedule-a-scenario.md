@@ -13,14 +13,16 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '575'
-ht-degree: 18%
+source-wordcount: '599'
+ht-degree: 17%
 ---
 # 安排情境執行時間
 
 依預設，一個案例每15分鐘執行一次。 您可以定義已啟動案例執行的時間和頻率，以變更此專案。 融合情境可以排程為每5分鐘執行一次。
+
+情境的排程執行絕不重疊。 如需詳細資訊，請參閱文章「加速案例」中的[排程執行](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#scheduled-runs)和[依排程批次處理](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#batch-on-a-schedule)。
 
 ## 存取權要求
 
@@ -54,7 +56,7 @@ ht-degree: 18%
 ## 安排情境執行時間
 
 1. 按一下左側面板中的&#x200B;**案例**&#x200B;索引標籤。
-1. 選取您要排程的情境。
+1. Select您要排程的情境。
 1. 在「情境詳細資料」頁面的右上角，按一下&#x200B;**[!UICONTROL 選項]** > **[!UICONTROL 排程]**
 
    或
@@ -69,14 +71,14 @@ ht-degree: 18%
     <tbody> 
      <tr> 
       <td role="rowheader">[!UICONTROL 執行案例]</td> 
-      <td> <p>選取您要執行情境的頻率，然後選取間隔。</p> 
+      <td> <p>Select您要執行情境的頻率，然後選取間隔。</p> 
        <ul> 
         <li> <p><strong>[!UICONTROL 為固定間隔]</strong> </p> <p>輸入執行之間的分鐘數。 預設值為15分鐘。</p> </li> 
         <li> <p><strong>[!UICONTROL 一次]</strong> </p> <p>輸入您希望案例執行的日期和時間。 使用格式<code>MM/DD/YYYY h:mm A</code>。 範例：<code>06/25/2019 11:00 PM</code>。</p> </li> 
         <li> <p><strong>[!UICONTROL 每天]</strong> </p> <p>輸入您希望案例執行的時間。 使用格式<code>h:mm A</code>。 範例：<code>11:00 PM</code>。</p> </li> 
-        <li> <p><strong>[!UICONTROL 一週天數]</strong> </p> <p>天數：選取您希望案例在一週中執行的天數。 您可以選取一或多天。</p> <p>時間：輸入您希望案例在所選日期執行的時間。 使用格式<code>h:mm A</code>。 範例： <code>11:00 PM</code></p> </li> 
-        <li> <p><strong>[!UICONTROL 當月天數]</strong> </p> <p>天數：選取您希望案例執行的月份天數。 您可以選取一或多天。</p> <p>時間：輸入您希望案例在所選日期執行的時間。 使用格式<code>h:mm A</code>。 範例： <code>11:00 PM</code></p> </li> 
-        <li> <p><strong>[!UICONTROL 指定的日期]</strong> </p> <p>月份：選取您要執行案例的月份。 您可以選取一或多個月份。</p> <p>天數：選取您希望案例執行的月份天數。 您可以選取一或多天。</p> <p>時間：輸入您希望案例在所選日期執行的時間。 使用格式<code>h:mm A</code>。 範例： <code>11:00 PM</code></p> </li> 
+        <li> <p><strong>[!UICONTROL 一週天數]</strong> </p> <p>日：Select您希望案例在一週中的哪幾天執行。 您可以選取一或多天。</p> <p>時間：輸入您希望案例在所選日期執行的時間。 使用格式<code>h:mm A</code>。 範例： <code>11:00 PM</code></p> </li> 
+        <li> <p><strong>[!UICONTROL 當月天數]</strong> </p> <p>天數： Select您希望案例執行的月份天數。 您可以選取一或多天。</p> <p>時間：輸入您希望案例在所選日期執行的時間。 使用格式<code>h:mm A</code>。 範例： <code>11:00 PM</code></p> </li> 
+        <li> <p><strong>[!UICONTROL 指定的日期]</strong> </p> <p>月份：Select您要執行情境的月份。 您可以選取一或多個月份。</p> <p>天數： Select您希望案例執行的月份天數。 您可以選取一或多天。</p> <p>時間：輸入您希望案例在所選日期執行的時間。 使用格式<code>h:mm A</code>。 範例： <code>11:00 PM</code></p> </li> 
        </ul> <p>備註：案例必須有日期才能在該日期執行。 例如，僅排定在該月第31天的情境將不會在2月、4月、6月、9月或11月執行，因為這些月份沒有第31天。</p> </td> 
      </tr> 
      <tr> 

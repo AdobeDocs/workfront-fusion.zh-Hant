@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: b800142d824927e5765eed50a831731e6b5d9925
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 19%
+source-wordcount: '506'
+ht-degree: 18%
 ---
 # 工作者集區
 
@@ -58,6 +58,8 @@ ht-degree: 19%
 * 執行佇列。
 
 執行案例時，它會傳遞到背景工作集區的執行佇列中。 集區中的工作程式會持續從執行集區提取任務，並同時處理這些任務。
+
+如需有關情境如何共用背景工作，以及加速或控制情境執行方式的相關資訊，請參閱[加速情境](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md)。
 
 如果執行佇列深度增加，且所有現有背景工作正在使用中，Workfront Fusion會透過新增更多背景工作來自動縮放集區。 此擴充功能是動態且以事件導向，這表示容量會根據即時負載而執行或訂立合約，您或您的組織無需採取任何動作。
 

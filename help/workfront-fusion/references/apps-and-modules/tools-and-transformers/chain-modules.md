@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '930'
 ht-degree: 10%
 ---
 # 鏈結模組
@@ -98,7 +98,7 @@ ht-degree: 10%
 >
 > 在生產情境中設定此模組之前，請先檢閱下列內容：
 >
-> * 停用[引發並忘記]時，**請勿在此案例上啟用認可觸發程式(CTL)**。 CTL將在暫停等待子回應時重試此案例，建立無限制的重試回圈。
+> * **當停用[引發並忘記]時，請勿在此案例上啟用認可觸發程式**。 提交觸發程式在暫停等待子回應，建立無限制的重試回圈時，將最後重試該案例。
 > * **將此模組放在疊代器內時請小心。** 為大型疊代器中的每個料號分派子案例會建立顯著的平台負載。 考慮內嵌子情境的邏輯，或在迭代器外預先計算共用查詢。
 > * **引發並忘記**&#x200B;表示父系無法檢視子系是否執行或成功。 只有在獨立監視子項失敗時才使用。
 >
@@ -122,6 +122,8 @@ ht-degree: 10%
 
 1. 輸入要傳遞給子案例的資訊或對應到「呼叫子案例」模組中。
 1. （條件式）如果您希望父案例繼續執行而不等待子案例的回應，請啟用&#x200B;**引發並忘記**&#x200B;選項。
+
+   如需詳細資訊，請參閱加速案例文章中的[鏈結：等待或引發並忘記](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)。
 1. 按一下&#x200B;**確定**&#x200B;以儲存模組。
 
 >[!NOTE]

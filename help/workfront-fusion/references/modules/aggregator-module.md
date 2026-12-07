@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '810'
-ht-degree: 11%
+source-wordcount: '834'
+ht-degree: 10%
 ---
 # [!UICONTROL 彙總]模組
 
@@ -101,6 +101,8 @@ ht-degree: 11%
 >
 >[!UICONTROL 彙總]模組不會輸出來源模組與[!UICONTROL 彙總]模組之間模組產生的組合。 在[!UICONTROL 彙總]之後，流程中的模組無法存取這些組合。 如果您需要來源模組與[!UICONTROL 彙總程式]模組之間的模組所輸出的任何套件組合資料，請務必在[!UICONTROL 彙總程式]模組的設定（例如[!UICONTROL 陣列彙總程式]模組設定中的[!UICONTROL 彙總欄位]欄位）中包含指定專案。
 
+
+如需彙總器如何減少案例呼叫次數的詳細資訊，請參閱加速案例文章中的[迭代器和彙總](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)。
 
 ## 彙總如何運作的範例案例
 

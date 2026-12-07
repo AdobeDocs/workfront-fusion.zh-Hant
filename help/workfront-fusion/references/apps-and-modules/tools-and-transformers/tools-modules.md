@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '2290'
+source-wordcount: '2317'
 ht-degree: 4%
 ---
 # [!UICONTROL 工具]
@@ -138,7 +138,7 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td role="rowheader">[!UICONTROL 重設值]</td> 
-   <td> <p>選取您希望模組重設值時。 這是您希望值在第一個值處重新開始的時間。</p> 
+   <td> <p>Select中讓模組重設值時。 這是您希望值在第一個值處重新開始的時間。</p> 
     <ul> 
      <li>[!UICONTROL After One Cycle]</li> 
      <li>[!UICONTROL 在一個案例執行後]</li> 
@@ -187,7 +187,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 變數存留期] </td> 
-   <td> <p>選取您想要變數維持有效期（保持相同值）的時間。</p> 
+   <td> <p>Select希望變數維持有效期（保持相同值）的時間。</p> 
     <ul> 
      <li><strong>[!UICONTROL One cycle]</strong>：變數對一個週期有效。 在收到一個案例執行中的多個Webhook時，這會很有用，因為更多Webhook會建立更多週期。 </li> 
      <li><strong>[!UICONTROL One execution]</strong>：變數對一個案例執行有效。 一個執行可以包含一個或多個週期。</li> 
@@ -210,7 +210,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 變數存留期] </td> 
-   <td> <p>選取您想要變數維持有效期（保持相同值）的時間。</p> 
+   <td> <p>Select希望變數維持有效期（保持相同值）的時間。</p> 
     <ul> 
      <li><strong>[!UICONTROL One cycle]</strong>：變數對一個週期有效。 在收到一個案例執行中的多個Webhook時很有用（更多Webhook =更多週期）。 </li> 
      <li><strong>[!UICONTROL One execution]</strong>：變數對一個案例執行有效。 一個執行可以包含一個或多個週期。</li> 
@@ -228,6 +228,8 @@ ht-degree: 4%
 此模組可讓您將情境流程延遲最多300秒（5分鐘）。
 
 例如，如果您想要降低[!DNL target]服務伺服器負載，或想在傳送大量簡訊或電子郵件時模擬人的行為，此函式就十分實用。
+
+休眠案例儲存工作者集區中其他案例無法使用的工作者。 如需詳細資訊，請參閱加速情境一文中的[睡眠](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sleeps)。
 
 <table style="table-layout:auto"> 
  <col> 
@@ -269,11 +271,11 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Source模組]</p> </td> 
-   <td> <p>選取您要從中彙總欄位的模組。</p> </td> 
+   <td> <p>Select您要從中彙總欄位的模組。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 彙總函式]</p> </td> 
-   <td> <p>選取您要用來彙總值的函式。</p> </td> 
+   <td> <p>Select您要用來彙總值的函式。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Group by]</p> </td> 
@@ -300,19 +302,19 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Source模組]</p> </td> 
-   <td> <p>選取您要從中彙總欄位的模組。</p> </td> 
+   <td> <p>Select您要從中彙總欄位的模組。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 彙總欄位]</td> 
-   <td> <p> 從上面選取的模組中選取包含要彙總至一個組合中的值的欄位。</p> </td> 
+   <td> <p> Select上述所選取模組中的欄位，其中包含您要彙總至一個套件組合的值。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 欄分隔符號]</p> </td> 
-   <td> <p>選取或輸入將分隔結果束中欄位值欄的分隔符號型別。 如果您選取[!UICONTROL 其他]，請在分隔符號欄位中輸入要用來分隔值的字元。</p> </td> 
+   <td> <p>Select或輸入分隔符號型別，用於分隔結果組合中的欄位值欄。 如果您選取[!UICONTROL 其他]，請在分隔符號欄位中輸入要用來分隔值的字元。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 列分隔符號]</p> </td> 
-   <td> <p>選取或輸入將分隔結果束中欄位值列的分隔符號型別。 如果您選取[!UICONTROL 其他]，請在分隔符號欄位中輸入要用來分隔值的字元。</p> </td> 
+   <td> <p>Select或輸入分隔符號型別，將分隔所產生組合中的欄位值列。 如果您選取[!UICONTROL 其他]，請在分隔符號欄位中輸入要用來分隔值的字元。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Group by]</p> </td> 
@@ -320,7 +322,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 在空白彙總後停止處理]</td> 
-   <td>選取此選項可在沒有結果時停止情境。</td> 
+   <td>Select此選項可在沒有結果時停止此案例。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -335,11 +337,11 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Source模組]</p> </td> 
-   <td> <p>選取您要從中彙總欄位的模組。</p> </td> 
+   <td> <p>Select您要從中彙總欄位的模組。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 列分隔符號]</p> </td> 
-   <td> <p>選取或輸入將分隔結果束中欄位值列的分隔符號型別。 如果您選取[!UICONTROL 其他]，請在分隔符號欄位中輸入要用來分隔值的字元。</p> </td> 
+   <td> <p>Select或輸入分隔符號型別，將分隔所產生組合中的欄位值列。 如果您選取[!UICONTROL 其他]，請在分隔符號欄位中輸入要用來分隔值的字元。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Group by]</p> </td> 
@@ -347,7 +349,7 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL 在空白彙總後停止處理]</td> 
-   <td>選取此選項可在沒有結果時停止情境。</td> 
+   <td>Select此選項可在沒有結果時停止此案例。</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 文字]</td> 
@@ -397,11 +399,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!UICONTROL Input data codepage]</td> 
-   <td> <p>選取輸入資料的編碼型別。 </p> </td> 
+   <td> <p>Select輸入資料的編碼型別。 </p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Output data codepage]</p> </td> 
-   <td> <p>選取目標（輸出）資料的編碼型別。</p> </td> 
+   <td> <p>Select您的目標（輸出）資料的編碼型別。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -427,7 +429,7 @@ ht-degree: 4%
      <ul> 
       <li>如需完整的中繼字元清單，請參閱MDN網頁檔案中的<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions">規則運算式</a>。</li> 
       <li>如需有關如何建立規則運算式的教學課程，我們建議<a href="https://regexone.com/">RegexOne</a>。</li> 
-      <li>若要嘗試規則運算式，我們建議使用<a href="https://regex101.com/">規則運算式101</a>網站。 在左側面板中選取ECMAScript (JavaScript) FLAVOR 。</li> 
+      <li>若要嘗試規則運算式，我們建議使用<a href="https://regex101.com/">規則運算式101</a>網站。 在左側面板中Select ECMAScript (JavaScript) FLAVOR 。</li> 
      </ul> 
     </div> </td> 
   </tr> 

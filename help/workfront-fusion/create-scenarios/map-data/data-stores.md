@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1366'
+source-wordcount: '1394'
 ht-degree: 7%
 ---
 # 建立及管理資料存放區
@@ -40,6 +40,8 @@ ht-degree: 7%
 如需有關Workfront Fusion中資料存放區的影片簡介，請參閱：
 
 * [資料存放區](https://video.tv.adobe.com/v/3427029/){target=_blank}
+
+如需使用資料存放區以公平順序處理記錄的範例，請參閱文章「加速案例」中的[資料存放區中的公平佇列](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fair-queue-in-a-data-store)。
 
 ## 存取權要求
 
@@ -81,7 +83,7 @@ Ultimate套件上的Fusion執行個體會收到：
 * 100 MB的空間
 * 50個資料存放區
 
-### 選取和Prime計畫
+### Select和Prime計畫
 
 Select或Prime套件上的Fusion執行個體會收到：—>
 
@@ -127,7 +129,7 @@ Select或Prime套件上的Fusion執行個體會收到：—>
       <td> <p>[!UICONTROL 資料結構]</p> </td> 
       <td> <p>資料結構是表格的欄清單。 此清單指示欄名稱和資料型別。</p> <p>執行下列其中一項：</p> 
        <ul> 
-        <li><b>選取已建立的資料結構</b></li> 
+        <li><b>Select已建立的資料結構</b></li> 
         <li><b>新增資料結構</b> <p>按一下<strong>[!UICONTROL 新增]</strong>以建立新的資料結構。</p> <p>如需詳細資訊，請參閱本文中的<a href="#set-up-the-data-structure" class="MCXref xref">設定資料結構</a>一節。</p> </li> 
         <li style="font-weight: bold;"> <p>將此欄位留空</p> <p style="font-weight: normal;">如果您未選取或新增資料結構，資料庫將僅包含主索引鍵。 如果您只想儲存金鑰，而且只想知道資料庫中是否存在特定金鑰，這種資料庫型別就相當實用。</p> </li> 
        </ul> </td> 

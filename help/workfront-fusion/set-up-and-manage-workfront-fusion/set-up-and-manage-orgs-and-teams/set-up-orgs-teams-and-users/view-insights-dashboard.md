@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: ddba13c9b0e8ad8eafd2bb4a44efcbd741f99a00
+source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
 workflow-type: tm+mt
-source-wordcount: '1505'
+source-wordcount: '1977'
 ht-degree: 2%
 ---
 # 檢視組織的前瞻分析控制面板
@@ -63,10 +63,15 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
 -->
 
-在Fusion Insights儀表板中，您可以看到以下量度。
+在Fusion Insights儀表板中，您可以看到以下區域中的量度。
+
+### 失敗的執行記錄
 
 * **失敗的執行記錄檔**
 此表格列出整個組織中每個失敗或警告案例的執行情形，因此您可以在不離開控制面板的情況下尋找問題執行並進行疑難排解。
+
+### 作業
+
 * **組織作業**
 此圖表可讓您檢視組織中使用的作業數目。 您可以選取特定的團隊或案例，並檢視過去一週、一個月或年中的作業。
 * 聯結器的&#x200B;**作業**
@@ -74,13 +79,47 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
   若要檢視聯結器的詳細資訊，請將游標停留在圖表的該區段上。 視窗會顯示聯結器的名稱、運算元及其在總操作中的份額。
 * 依團隊的&#x200B;**作業**
-此排名清單顯示過去一週、一個月或一年中執行最多作業的團隊，以及每個團隊在總數中的份額。 若要依團隊篩選其他Widget，請按一下團隊。
+此排名清單顯示過去一週、一個月或一年中執行最多作業的團隊，以及每個團隊在總數中的份額。 若要依團隊篩選其他介面工具集，包括&#x200B;**Webhook佇列**&#x200B;介面工具集，請按一下團隊。
 * **依作業排名最前的案例**
 此圖表可讓您檢視哪些案例使用最多作業。 您可以選取特定團隊，或檢視過去一天、一週或月的資料。
+* **資料存放區存放區**
+此Widget會顯示您團隊的資料存放區已多滿，因此您可以發現即將用完空間的存放區。
+
+  * Widget會列出所選團隊的資料存放區，第一為最大，最後為空白存放區。 每一列會顯示商店名稱。 若要開啟商店，請按一下名稱。
+  * 每個長條都會顯示使用了多少商店本身的容量，標籤為`size / max size`。 長條圖的顏色顯示商店已滿的程度：
+
+    * 藍色：存放區處於正常層級。
+    * 橙色，具有&#x200B;**[!UICONTROL 高]**&#x200B;徽章：商店的容量是其容量的50%或更多。
+    * 紅色，具有&#x200B;**[!UICONTROL 接近限制]**&#x200B;徽章：此存放區為其容量的80%或更多。
+
+  * Widget的右上角顯示團隊已在其所有資料存放區中配置多少儲存空間（與團隊的儲存空間限制相比）。 例如，「已配置70 MB的500 MB」。 如果團隊沒有限制，Widget只會顯示配置的數量，例如「70 MB已配置」。
+  * Widget一次會顯示一個團隊的資料存放區。 若要選擇專案團隊，請使用「資源」標題中的專案團隊選擇器。 當您按一下&#x200B;**團隊作業**&#x200B;介面工具集中的團隊時，也會在此介面工具集中選取該團隊。
+  * 當您捲動時，清單會載入更多資料存放區。 如果團隊沒有資料存放區，Widget會顯示「還沒有資料存放區」。 如果Widget無法載入，則會顯示「無法載入資料存放區儲存空間」。 若要更新Widget，請按一下[重新整理]。**&#x200B;**
+
+  <!-- BECKY CHECK ME: The request refers to "the team picker in the Resources header", but this article does not describe a Resources section or header. Confirm the exact name and location of that header and picker in the live UI. Also confirm whether the Refresh button in the request is the widget's own Refresh button or the page-level Refresh button described under "Refresh the Insights dashboard", and whether "the top-right corner" is the top-right corner of the widget. -->
 
 >[!NOTE]
 >
 >在「作業」區段頂端選取的時間範圍會套用至該區段中的所有量度。
+
+### 資源
+
+>[!NOTE]
+>
+>Widget一次會顯示一個團隊的Webhook。 若要選擇專案團隊，請使用「資源」標題中的專案團隊選擇器。 當您按一下&#x200B;**團隊作業**&#x200B;介面工具集中的團隊時，也會在此介面工具集中選取該團隊。
+
+* **個Webhook佇列**
+此Widget會顯示哪些Webhook有等待處理的事件，因此您可以在事件延遲或遺失之前發現待處理專案。
+
+  * Widget只會列出佇列最大的Webhook。 每一列都會顯示案例名稱，並在其下方加上webhook名稱。 若要開啟案例或webhook，請按一下名稱。
+  * 每個長條都會顯示佇列對貴組織限制的佔有率，標籤為`queued / limit – percent`。 長條圖的顏色顯示佇列已滿的程度：
+
+    * 藍色：佇列處於正常層級。
+    * 橙色，具有&#x200B;**[!UICONTROL 高]**&#x200B;徽章：佇列超過限制的50%或更多。
+    * 紅色，具有&#x200B;**[!UICONTROL 接近限制]**&#x200B;徽章：佇列超過限制的80%或更多。
+
+  * **[!UICONTROL 已停用]**&#x200B;徽章表示事件正在等待，但沒有處理它們。
+  * 清單會在您捲動時載入更多Webhook。 如果沒有等待中的事件，Widget會顯示「無已佇列的事件」。 如果Widget無法載入，則會顯示「無法載入webhook佇列」。
 
 <!--
 
@@ -165,7 +204,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
 ## 重新整理見解儀表板
 
-若要重新載入每個介面工具集的資料，請按一下&#x200B;**[!UICONTROL 自訂]**&#x200B;旁的&#x200B;**[!UICONTROL 重新整理]**。
+若要重新載入每個Widget的資料，請按一下&#x200B;**[!UICONTROL 自訂]**&#x200B;旁的&#x200B;**[!UICONTROL 重新整理]**&#x200B;圖示![重新整理圖示](assets/refresh-icon.png)。
 
 * 每個Widget會保留其篩選器。
 * **[!UICONTROL 重新整理]**&#x200B;按鈕會顯示擱置狀態，直到所有Widget完成載入。

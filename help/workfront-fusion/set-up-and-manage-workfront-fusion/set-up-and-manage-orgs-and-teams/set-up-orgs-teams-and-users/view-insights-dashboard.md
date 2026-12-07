@@ -45,7 +45,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
+若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
 
 +++
 
@@ -75,11 +75,11 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 * **組織作業**
 此圖表可讓您檢視組織中使用的作業數目。 您可以選取特定的團隊或案例，並檢視過去一週、一個月或年中的作業。
 * 聯結器的&#x200B;**作業**
-此環圈圖顯示哪些聯結器在過去一週、一個月或一年中執行您組織的大部分作業。 前八個聯結器會個別列出，其餘則群組為**其他**。
+此環圈圖顯示哪些聯結器在過去一週、一個月或一年中執行您組織的大部分作業。 前八個聯結器會個別列出，其餘則群組為&#x200B;**其他**。
 
   若要檢視聯結器的詳細資訊，請將游標停留在圖表的該區段上。 視窗會顯示聯結器的名稱、運算元及其在總操作中的份額。
 * 依團隊的&#x200B;**作業**
-此排名清單顯示過去一週、一個月或一年中執行最多作業的團隊，以及每個團隊在總數中的份額。 若要依團隊篩選其他介面工具集，包括**Webhook佇列**&#x200B;介面工具集，請按一下團隊。
+此排名清單顯示過去一週、一個月或一年中執行最多作業的團隊，以及每個團隊在總數中的份額。 若要依團隊篩選其他介面工具集，包括&#x200B;**Webhook佇列**&#x200B;介面工具集，請按一下團隊。
 * **依作業排名最前的案例**
 此圖表可讓您檢視哪些案例使用最多作業。 您可以選取特定團隊，或檢視過去一天、一週或月的資料。
 * **資料存放區存放區**
@@ -94,7 +94,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
   * Widget的右上角顯示團隊已在其所有資料存放區中配置多少儲存空間（與團隊的儲存空間限制相比）。 例如，「已配置70 MB的500 MB」。 如果團隊沒有限制，Widget只會顯示配置的數量，例如「70 MB已配置」。
   * Widget一次會顯示一個團隊的資料存放區。 若要選擇專案團隊，請使用「資源」標題中的專案團隊選擇器。 當您按一下&#x200B;**團隊作業**&#x200B;介面工具集中的團隊時，也會在此介面工具集中選取該團隊。
-  * 當您捲動時，清單會載入更多資料存放區。 如果團隊沒有資料存放區，Widget會顯示「還沒有資料存放區」。 如果Widget無法載入，則會顯示「無法載入資料存放區儲存空間」。 若要更新Widget，請按一下[重新整理]。****
+  * 當您捲動時，清單會載入更多資料存放區。 如果團隊沒有資料存放區，Widget會顯示「還沒有資料存放區」。 如果Widget無法載入，則會顯示「無法載入資料存放區儲存空間」。 若要更新Widget，請按一下[重新整理]。**&#x200B;**
 
   <!-- BECKY CHECK ME: The request refers to "the team picker in the Resources header", but this article does not describe a Resources section or header. Confirm the exact name and location of that header and picker in the live UI. Also confirm whether the Refresh button in the request is the widget's own Refresh button or the page-level Refresh button described under "Refresh the Insights dashboard", and whether "the top-right corner" is the top-right corner of the widget. -->
 
@@ -178,7 +178,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 1. 按一下頁面頂端附近的&#x200B;**報表**&#x200B;索引標籤。
 
    **[!UICONTROL 組織作業]** Widget會開啟篩選為該案例和團隊的頁面，頁面會捲動至Widget。
-   如果您已從頁面移除介面工具集，則會改為顯示警告訊息，其中包含**[!UICONTROL 新增Widget]**&#x200B;按鈕。
+   如果您已從頁面移除介面工具集，則會改為顯示警告訊息，其中包含&#x200B;**[!UICONTROL 新增Widget]**&#x200B;按鈕。
 
 ## 自訂見解儀表板
 
@@ -262,7 +262,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
 1. 按一下執行以檢視有關其錯誤的更多詳細資料。
 1. 若要取得錯誤的簡單語言說明，請將游標移至失敗的執行上，然後按一下&#x200B;**[!UICONTROL 說明]**。 如需詳細資訊，請參閱[說明AI](/help/workfront-fusion/manage-scenarios/explain-errors-with-ai.md)的案例錯誤。
-1. 若要重新啟用一或多個在重複失敗後自動停用的案例，請選取執行，然後按一下[啟用]。****
+1. 若要重新啟用一或多個在重複失敗後自動停用的案例，請選取執行，然後按一下[啟用]。**&#x200B;**
 
    >[!NOTE]
    >

@@ -53,7 +53,7 @@ ht-degree: 4%
  </tbody>
 </table>
 
-若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
+若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
 
 +++
 
@@ -168,7 +168,7 @@ ht-degree: 4%
 
 [!UICONTROL 鏈]聯結器會呼叫子案例。 依預設，父案例會等待並取得子項的輸出，而等待不會計入父項的40分鐘逾時。 透過[!UICONTROL 引發並忘記]，父項會立即繼續，但絕不會學習子項是否執行、成功或失敗。 [!UICONTROL 引發並忘記]預設為關閉。
 
-子案例必須到達每個路由上父]模組的[!UICONTROL Return回應。 否則，父項會永遠等待。
+子案例必須到達每個路由上父模組的Return回應。 否則，父項會永遠等待。
 
 在下列範例中，父項執行在等待子項並傳回輸出時需要30秒，而在[!UICONTROL 引發並忘記]且沒有輸出時則需要10秒。
 

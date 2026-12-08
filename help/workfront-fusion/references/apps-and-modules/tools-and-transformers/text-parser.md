@@ -106,7 +106,7 @@ ht-degree: 11%
   </tr> 
   <tr> 
    <td>[!UICONTROL 元素型別]</td> 
-   <td> <p> 選取您要從HTML程式碼擷取的元素型別。 </p> 
+   <td> <p> Select是您要從HTML程式碼擷取的元素型別。 </p> 
     <ul> 
      <li>[!UICONTROL Image]</li> 
      <li>[!UICONTROL 連結]</li> 
@@ -134,7 +134,7 @@ ht-degree: 11%
   </tr> 
   <tr> 
    <td>[!UICONTROL 模式]</td> 
-   <td> <p>選取反映您要從文字中剖析之元素的圖樣。</p> <p>若要輸入自訂規則運算式，請從清單中選取「自訂」，然後在「自訂規則運算式」欄位中輸入自訂運算式。</td> 
+   <td> <p>Select會呈現您想要從文字剖析之元素的模式。</p> <p>若要輸入自訂規則運算式，請從清單中選取「自訂」，然後在「自訂規則運算式」欄位中輸入自訂運算式。</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 忽略重複發生次數]</td> 
@@ -155,7 +155,7 @@ ht-degree: 11%
   </tr> 
   <tr> 
    <td>[!UICONTROL 分行符號] </td> 
-   <td> <p>選取新行的型別（分行符號）。</p> </td> 
+   <td> <p>Select新行的型別（分行符號）。</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL 大寫標題]</p> </td> 
@@ -174,7 +174,7 @@ ht-degree: 11%
 
 * 如需完整的中繼字元清單，請參閱MDN網頁檔案中的[規則運算式](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)。
 * 如需有關如何建立規則運算式的教學課程，我們建議[RegexOne](https://regexone.com/)。
-* 若要嘗試規則運算式，我們建議使用[規則運算式101](https://regex101.com/)網站。 在左側面板中選取ECMAScript (JavaScript) FLAVOR 。
+* 若要嘗試規則運算式，我們建議使用[規則運算式101](https://regex101.com/)網站。 在左側面板中Select ECMAScript (JavaScript) FLAVOR 。
 
 <table style="table-layout:auto"> 
  <col> 

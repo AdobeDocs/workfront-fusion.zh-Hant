@@ -52,7 +52,7 @@ ht-degree: 17%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -63,7 +63,7 @@ ht-degree: 17%
 若要將輸出專案指派給模組的輸入欄位：
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要對應資料的情境。
+1. Select是您要對應資料的情境。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 按一下應處理先前一個或多個模組輸出的模組。
 1. 在顯示的「模組設定」面板中，按一下您要使用先前模組輸出之專案值的欄位。
@@ -128,7 +128,7 @@ ht-degree: 17%
 若要執行單一模組：
 
 1. 在模組上按一下滑鼠右鍵，然後在顯示的功能表中按一下&#x200B;**[!UICONTROL 僅執行此模組]**。
-1. 提供輸入專案的範例值，然後按一下[確定]。**&#x200B;**
+1. 提供輸入專案的範例值，然後按一下[確定]。****
 1. 當模組完成執行時，按一下模組上方的泡泡圖示，以探索其完整輸出。
 
    後續模組的對應面板現在包含模組輸出中的所有專案。

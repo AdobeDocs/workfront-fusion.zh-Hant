@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 72%
+source-wordcount: '1366'
+ht-degree: 76%
 ---
 # Fusion 效能護欄
 
@@ -44,14 +44,6 @@ ht-degree: 72%
 
 * 雖然情境中的模組數量沒有上限，但超過 150 個模組的情境會對您的 Workfront Fusion 系統效能產生負面影響。 因此，我們不建議建立包含超過 150 個模組的情境。
 * 案例名稱不能超過120個字元。
-
-## 鏈結情境
-
-* 案例鏈結功能位於Beta中，不建議用於關鍵任務工作流程。 由於Beta功能，行為可能會變更，且邊緣案例可能無法完全處理。
-
-  如需穩定整合，請考慮使用HTTP請求模組透過webhook觸發第二個情境。 此模式會使用完全支援的原語，並為每個案例提供獨立的執行控制。
-
-  如果您選擇使用鏈結的情境，請檢閱文章[將多個情境鏈結在一起](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)中的設計指引和限制。
 
 ## 作業
 

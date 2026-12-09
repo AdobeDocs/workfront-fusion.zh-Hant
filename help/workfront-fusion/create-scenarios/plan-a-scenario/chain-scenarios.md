@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1780'
-ht-degree: 8%
+source-wordcount: '1701'
+ht-degree: 9%
 ---
 # 將多個情境鏈結在一起
-
->[!IMPORTANT]
->
->此功能位於Beta中，不建議用於關鍵任務生產工作流程。 由於Beta功能，行為可能會變更，且邊緣案例可能無法完全處理。
->
->對於穩定整合，考慮使用HTTP請求模組透過webhook觸發第二個案例，此模式使用完全支援的原語並給予每個案例獨立的執行控制。
->
->如果您選擇使用鏈結的情境，請仔細檢閱本文中的設計指引和限制，特別是[最佳實務](#best-practices)區段。
 
 您可以將案例鏈結在一起，讓一個案例觸發另一個案例，然後將第二個案例輸出的資料傳回給第一個案例。 這可讓您建立更多模組化的案例，而不需在多個案例中重複案例區段。
 

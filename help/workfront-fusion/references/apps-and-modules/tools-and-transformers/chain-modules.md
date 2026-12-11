@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '858'
+source-wordcount: '823'
 ht-degree: 11%
 ---
 # 鏈結模組
@@ -89,8 +89,6 @@ ht-degree: 11%
 >[!IMPORTANT]
 >
 > 在生產情境中設定此模組之前，請先檢閱下列內容：
->
-> * **當停用[引發並忘記]時，請勿在此案例上啟用認可觸發程式**。 提交觸發程式在暫停等待子回應，建立無限制的重試回圈時，將最後重試該案例。
 > * **將此模組放在疊代器內時請小心。** 為大型疊代器中的每個料號分派子案例會建立顯著的平台負載。 考慮內嵌子情境的邏輯，或在迭代器外預先計算共用查詢。
 > * **引發並忘記**&#x200B;表示父系無法檢視子系是否執行或成功。 只有在獨立監視子項失敗時才使用。
 >

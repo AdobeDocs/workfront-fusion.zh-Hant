@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '1701'
+source-wordcount: '1652'
 ht-degree: 9%
 ---
 # 將多個情境鏈結在一起
@@ -115,10 +115,6 @@ Workfront Fusion會使用資料結構，將資訊從父案例傳輸到子案例�
 ### 使用錯誤處理來確保回應
 
 由於父案例在等待子案例的回應之後才能繼續，因此您必須確保子案例已建置，以便在遇到錯誤時也能提供回應。
-
-### 請勿使用「最後提交觸發程式(CTL)」設定
-
-我們不建議將情境設定「提交觸發最後一個(CTL)」與鏈結情境搭配使用。 如果您在使用鏈結的案例上需要重試行為，請使用具有定義的最大重試計數的錯誤處理路由來明確實作它。
 
 ### 限制巢狀深度
 

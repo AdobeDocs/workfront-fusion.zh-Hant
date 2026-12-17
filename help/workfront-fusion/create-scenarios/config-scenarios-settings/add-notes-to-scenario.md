@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '256'
-ht-degree: 39%
+source-wordcount: '485'
+ht-degree: 21%
 ---
 # 在情境中加入備註
 
@@ -52,6 +52,11 @@ ht-degree: 39%
 
 ## 新增註釋
 
+* [將附註新增至模組](#add-a-note-to-a-module)
+* [在新的體驗中於畫布上的任何位置新增附註](#add-a-note-anywhere-on-the-canvas-in-the-new-experience)
+
+### 將附註新增至模組
+
 1. 以滑鼠右鍵按一下Workfront模組，然後按一下&#x200B;**[!UICONTROL 新增附註]**。
 1. 在出現的附註中，按一下「編輯」圖示![「編輯」圖示](assets/edit-note.png)。
 1. 輸入附註的文字。
@@ -65,3 +70,23 @@ ht-degree: 39%
    當註記開啟時，註記圖示周圍會出現一個圓圈。
 
    ![附有圓圈的附註圖示](assets/notes-icon-with-circle.png)
+
+### 在新的體驗中於畫布上的任何位置新增附註
+
+在新的「案例Designer」中，您也可以將註記新增至畫布上的空白點。
+
+如需有關新Scenario Designer的詳細資訊，請參閱「案例編輯器」一文中的[在新體驗中使用案例編輯器](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#use-the-scenario-editor-in-the-new-experience-recommended)。
+
+1. 按一下左側面板中的&#x200B;**[!UICONTROL 情境]**。
+1. 尋找您想要的情境，然後按一下名稱。
+1. 按一下情境上的任何位置以輸入情境編輯器。
+1. 以滑鼠右鍵按一下畫布上的空白區域，然後按一下&#x200B;**[!UICONTROL 新增附註]**。
+1. 在出現的註記中，按一下「編輯」圖示。
+1. 輸入註記的文字，然後按一下離開註記。 註記會自動儲存。
+1. （可選）若要移動註記，請將其拖曳至新位置。
+1. （可選）若要變更附註，請按一下「編輯」圖示，然後變更文字。
+1. （可選）若要移除註記，請按一下註記上的X。
+
+附註是情境的一部分，因此開啟情境的每個人都會看到附註。 若要顯示或隱藏所有附註，請按一下工具列中的&#x200B;**[!UICONTROL 附註]**&#x200B;按鈕。 您仍然可以透過在模組上按一下右鍵來將附註新增至模組。
+
+傳統體驗會保留已新增至畫布的附註，但不會顯示這些附註。

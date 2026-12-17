@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: cb90aa39325068566e17bbb102969a537e527dc2
+source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
 workflow-type: tm+mt
-source-wordcount: '4353'
-ht-degree: 14%
+source-wordcount: '4415'
+ht-degree: 13%
 ---
 # Veeva Vault 模組
 
@@ -75,7 +75,7 @@ ht-degree: 14%
 
 您可以直接從Veeva Vault模組內建立與Veeva Vault帳戶的連線。
 
-建立連線時，您可以選取是否使用密碼，或是否使用OAuth2驗證。
+建立連線時，您可以選取是否使用密碼，或是否使用OAuth2驗證。 有兩種OAuth2連線型別。 一個使用使用者端憑證授權型別，另一個使用授權碼授權型別。
 
 ### 使用使用者名稱和密碼連線至Veeva Vault
 
@@ -114,8 +114,15 @@ ht-degree: 14%
 
 ### 使用OAuth2驗證連線至Veeva Vault
 
+Veeva Vault有兩種OAuth2連線型別。 Select符合您驗證需求的連線型別：
+
+* `Veeva Oauth 2`：使用使用者端認證授權型別。
+* `Veeva Oauth 2 (authorization code)`：使用授權碼授予型別。
+
+這兩種連線型別的欄位相同。
+
 1. 在任何Veeva儲存庫模組中，按一下[連線]欄位旁的&#x200B;**新增**。
-1. 在&#x200B;**連線型別**&#x200B;欄位中，選取`Veeva Oauth 2`。
+1. 在&#x200B;**連線型別**&#x200B;欄位中，選取`Veeva Oauth 2`或`Veeva Oauth 2 (authorization code)`。
 1. 填寫下列欄位。
 
    <table style="table-layout:auto"> 
@@ -128,7 +135,7 @@ ht-degree: 14%
       </tr> 
       <tr> 
        <td role="rowheader">授權伺服器提供者</td> 
-       <td> <p>選取您要用於此驗證的提供者。</p> 
+       <td> <p>Select：您要用於此驗證的提供者。</p> 
        <p><b>注意：</b>選取Azure做為授權伺服器提供者時，Veeva Vault會使用Azure AD使用者端認證。</p>
        </td> 
       </tr> 
@@ -234,11 +241,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要建立檔案、繫結器或範本。</p> </td> 
+   <td> <p>Select （無論您是要建立檔案、活頁夾或範本）。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">  <p>選取欄位</p> </td> 
-   <td> <p>選取您要輸入資料的欄位，然後在那些欄位中輸入資料。</td> 
+   <td role="rowheader">  <p>Select欄位</p> </td> 
+   <td> <p>Select會提供您想為其輸入資料的欄位，然後在這些欄位中輸入資料。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -261,7 +268,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>選取或對應您要建立關聯性之版本的ID。</td> 
+   <td> <p>Select或對應您要建立關係的版本ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>目標檔案ID</p> </td> 
@@ -309,7 +316,7 @@ ht-degree: 14%
  <tbody> 
   <tr> 
    <td role="rowheader">附註型別 </td> 
-   <td> <p>選取您要建立的註釋型別。</p> </td> 
+   <td> <p>Select您要建立的註解型別。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
@@ -344,8 +351,8 @@ ht-degree: 14%
    <td> <p>參照允許註釋參照外部來源。 針對您想要加入至註釋的每個參考，按一下<b>加入專案</b>，然後輸入參考的型別、檔案版本ID和註釋。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>選取欄位</p> </td> 
-   <td> <p>選取您要提供值的欄位，然後在每個欄位中輸入值。 可用欄位取決於註解型別。</p> </td> 
+   <td role="rowheader"> <p>Select欄位</p> </td> 
+   <td> <p>Select提供您想要提供值的欄位，然後在每個欄位中輸入值。 可用欄位取決於註解型別。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -365,7 +372,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要建立範本或檔案。</p> </td> 
+   <td> <p>Select （無論您是要建立範本或檔案）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>檔案資料</p> </td> 
@@ -388,7 +395,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>輸入型別</p> </td> 
-   <td> <p>選取您要用來建立這些關係的輸入型別。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Select您用來建立這些關係的輸入型別。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>檔案資料</p> </td> 
@@ -452,11 +459,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要刪除檔案、繫結器或範本。</p> </td> 
+   <td> <p>Select （不論您想要刪除檔案、繫結器或範本）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>檔案ID/繫結器ID/範本名稱</p> </td> 
-   <td> <p>選取您要刪除的專案。</td> 
+   <td> <p>Select您要刪除的專案。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -479,7 +486,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>選取或對應您要刪除關聯性的版本ID。</td> 
+   <td> <p>Select或對應您要刪除關係的版本ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>關係ID</p> </td> 
@@ -529,7 +536,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>輸入型別</p> </td> 
-   <td> <p>選取您要提供的輸入型別，以刪除這些關係。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Select您用來刪除這些關係的輸入型別。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>檔案資料</p> </td> 
@@ -556,11 +563,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要下載檔案或範本。</p> </td> 
+   <td> <p>Select （不論您是要下載檔案或範本）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>下載型別</p> </td> 
-   <td> <p>選取您要下載檔案或檔案版本。</p> </td> 
+   <td> <p>Select （不論您是要下載檔案或檔案版本）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>檔案ID/範本名稱</p> </td> 
@@ -591,7 +598,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要刪除檔案、繫結器或範本。</p> </td> 
+   <td> <p>Select （不論您想要刪除檔案、繫結器或範本）。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>來源</p> </td> 
@@ -626,11 +633,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取是否要擷取檔案、繫結器或範本的資料。</p> </td> 
+   <td> <p>Select可讓您擷取檔案、資料夾或範本的資料。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>檔案ID/繫結器ID/範本名稱</p> </td> 
-   <td> <p>選取您要擷取資料的欄位。</td> 
+   <td> <p>Select您想要擷取資料的欄位。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -649,11 +656,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>文件 ID</p> </td> 
-   <td> <p>選取或對應您要擷取註釋的檔案。 </p> </td> 
+   <td> <p>Select或對應您要擷取註解的檔案。 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>選取或對應您要擷取註解之版本的ID。</td> 
+   <td> <p>Select或對應您要擷取註解之版本的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">傳回附註的最大數量</td> 
@@ -676,11 +683,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>文件 ID</p> </td> 
-   <td> <p>選取或對應您要擷取關係的檔案。 </p> </td> 
+   <td> <p>Select或對應您要擷取其關係的檔案。 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>版本</p> </td> 
-   <td> <p>選取或對應您要擷取關係之版本的ID。</td> 
+   <td> <p>Select或對應您要擷取其關係之版本的ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">傳回關係的最大數量</td> 
@@ -703,19 +710,19 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要在檔案或繫結器上執行動作。</p> </td> 
+   <td> <p>無論您想在檔案或繫結器上執行動作，Select都可以。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>檔案/資料夾</p> </td> 
-   <td> <p>選取您要對其執行動作的檔案或資料夾。</td> 
+   <td> <p>Select您要對其執行動作的檔案或資料夾。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>檔案版本/繫結器版本</p> </td> 
-   <td> <p>選取您要對其執行動作的檔案或資料夾。</td> 
+   <td> <p>Select您要對其執行動作的檔案或資料夾。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>動作</p> </td> 
-   <td> <p>選取要在檔案或繫結器上執行的動作。</td> 
+   <td> <p>Select要在檔案或繫結器上執行的動作。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -734,7 +741,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要列出檔案、資料夾或範本。</p> </td> 
+   <td> <p>Select中列出檔案、資料夾或範本。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">傳回結果的最大數量</td> 
@@ -795,7 +802,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要建立範本或檔案</p> </td> 
+   <td> <p>Select （無論您是要建立範本或檔案）</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>檔案資料</p> </td> 
@@ -818,7 +825,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要建立檔案、檔案版本、繫結器或範本。</p> </td> 
+   <td> <p>Select，無論您是要建立檔案、檔案版本、繫結器或範本。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ID/名稱</p> </td> 
@@ -829,8 +836,8 @@ ht-degree: 14%
    <td> <p>輸入或對應您要更新的物件ID或名稱。</p> </td> 
   </tr> 
    <tr> 
-   <td role="rowheader">  <p>選取欄位</p> </td> 
-   <td> <p>選取您要輸入資料的欄位，然後在那些欄位中輸入資料。</td> 
+   <td role="rowheader">  <p>Select欄位</p> </td> 
+   <td> <p>Select會提供您想為其輸入資料的欄位，然後在這些欄位中輸入資料。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -857,7 +864,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取是否要建立或複製記錄，或是否要深層複製記錄。</p> </td> 
+   <td> <p>Select是要建立或複製記錄，還是要深層複製記錄。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">移轉模式</td> 
@@ -896,15 +903,15 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取要刪除記錄，還是重疊刪除記錄。</p> </td> 
+   <td> <p>Select是刪除記錄，還是階層式刪除記錄。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">物件名稱</td> 
-   <td>選取您要刪除的物件。</td> 
+   <td>Select您要刪除的物件。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">記錄 ID</td> 
-   <td>選取您要刪除的記錄ID。</td> 
+   <td>Select您要刪除的記錄ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">外部 ID</td> 
@@ -927,11 +934,11 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">物件名稱</td> 
-   <td>選取您要擷取中繼資料的物件。</td> 
+   <td>Select物件，您要為其擷取中繼資料。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">記錄 ID</td> 
-   <td>選取您要擷取中繼資料的記錄ID。</td> 
+   <td>Select是要擷取中繼資料的記錄ID。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -950,7 +957,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>擷取當地語系化標籤</p> </td> 
-   <td> <p>選取「是」以擷取label和label_plural物件欄位的本地化（轉譯）字串。</p> </td> 
+   <td> <p>Select是：擷取label和label_plural物件欄位的本地化（轉譯）字串。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">傳回結果的最大數量</td> 
@@ -975,7 +982,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取是否要建立或複製記錄，或是否要深層複製記錄。</p> </td> 
+   <td> <p>Select是要建立或複製記錄，還是要深層複製記錄。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">移轉模式</td> 
@@ -991,7 +998,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">記錄 ID</td> 
-   <td>選取要更新的記錄識別碼。</td> 
+   <td>Select要更新的記錄ID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">狀態</td> 
@@ -1089,7 +1096,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">無觸發程式</td> 
-   <td>選取「是」以略過記錄或檔案觸發程式。</td> 
+   <td>Select是可略過記錄或檔案觸發程式。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1116,7 +1123,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">類型</td> 
-   <td> <p>選取您要擷取成功或失敗的工作。</p> </td> 
+   <td> <p>Select中，無論您是要擷取成功或失敗的工作，</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -1137,7 +1144,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">選擇您的主目錄</td> 
-   <td>選取要列出專案的起始目錄。</td> 
+   <td>Select是您要列出其專案的主目錄。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">訂單</td> 
@@ -1145,7 +1152,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">無觸發程式</td> 
-   <td>選取「是」以略過記錄或檔案觸發程式。</td> 
+   <td>Select是可略過記錄或檔案觸發程式。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1187,7 +1194,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader">內文型別</td> 
-   <td> <p>選取您要連同請求一起傳送的內文型別：</p>
+   <td> <p>Select您要連同請求一起傳送的內文型別：</p>
      <ul>
        <li><code>urlencoded</code></li>
        <li><code>multipart_form_data</code></li>
@@ -1260,7 +1267,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>類型</p> </td> 
-   <td> <p>選取您要建立範本或檔案</p> </td> 
+   <td> <p>Select （無論您是要建立範本或檔案）</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>檔案資料</p> </td> 
@@ -1283,7 +1290,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>稽核型別</p> </td> 
-   <td> <p>選取您要擷取資料的稽核型別。</p> </td> 
+   <td> <p>Select您要擷取資料的稽核型別。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>開始日期</p> </td> 
@@ -1295,7 +1302,7 @@ ht-degree: 14%
   </tr> 
   <tr> 
    <td role="rowheader"> <p>結果URL </p> </td> 
-   <td> <p>如果您想要取得URL以下載結果的CSV，請選取CSV。</p> </td> 
+   <td> <p>如果您想要取得URL以下載結果的CSV，請使用Select CSV。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">傳回結果的最大數量</td> 

@@ -3,9 +3,9 @@ user-guide-title: Adobe Workfront Fusion 文件
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 使用文件、教學課程和其他資源，了解如何在您的組織中實作並有效使用 Adobe Workfront Fusion。
 nudge: true
-source-git-commit: b019326033b723009e641739eeecbab4ce70df57
+source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
 workflow-type: tm+mt
-source-wordcount: '2880'
+source-wordcount: '2897'
 ht-degree: 45%
 ---
 
@@ -15,6 +15,7 @@ ht-degree: 45%
 * Fusion 發行活動 {#fusion-release-activity}
   * [Adobe Workfront Fusion 發行活動](/help/workfront-fusion/fusion-product-releases/fusion-release-activity.md)
   * Fusion版本 — 2026 {#fusion-releases-2026}
+    * [Workfront Fusion發行活動： 2026年12月14日當週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-14.md)
     * [Workfront Fusion發行活動： 2026年12月7日當週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-7.md)
     * [Workfront Fusion發行活動： 2026年11月30日當週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-11-30.md)
     * [Workfront Fusion發行活動： 2026年11月23日當週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-11-23.md)
@@ -417,6 +418,7 @@ ht-degree: 45%
     * Adobe 連接器 {#adobe-connectors}
       * [Adobe App Builder模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-app-builder.md)
       * [Adobe Acrobat Sign 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-sign-modules.md)
+      * [Acrobat模組中的分析器](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/analyzer-in-acrobat-modules.md)
       * [Adobe Authenticator 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-authenticator-modules.md)
       * [Adobe Campaign 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
       * [Adobe內容標籤模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
@@ -469,6 +471,7 @@ ht-degree: 45%
       * [電子郵件模組](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/email-modules.md)
       * [Figma 模組](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/figma-modules.md)
       * [Github 模組](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github.md)
+      * [GitHub Copilot代理程式模組](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github-copilot-agent-modules.md)
       * [GitLab 模組](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gitlab-modules.md)
       * [Gmail 模組](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gmail-modules.md)
       * [Google 行事曆模組](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/google-calendar-modules.md)

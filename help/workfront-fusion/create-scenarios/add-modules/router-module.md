@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '1869'
+source-wordcount: '1882'
 ht-degree: 6%
 ---
 # 新增路由器模組及設定路由
@@ -51,7 +51,7 @@ ht-degree: 6%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -65,7 +65,7 @@ ht-degree: 6%
 ### 將路由器模組新增至新體驗中的案例（建議）
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要新增路由器的案例。
+1. Select是您要新增路由器的情況。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 將滑鼠停留在您要新增路由器的模組右邊緣上，然後按一下&#x200B;**[!UICONTROL [新增另一個模組]**]。 在開啟的清單中，選取&#x200B;**[!UICONTROL 內建]**&#x200B;類別，然後選取&#x200B;**[!UICONTROL 流量控制]** > **[!UICONTROL 路由器]**。
 
@@ -99,7 +99,7 @@ ht-degree: 6%
 ### 新增路由器模組至傳統體驗中的案例
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要新增路由器的案例。
+1. Select是您要新增路由器的情況。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 在案例編輯器中，按一下要在其後新增路由器的模組右側控制代碼，然後在顯示的模組清單中選取&#x200B;**[!UICONTROL 流量控制]** > **路由器**。
 
@@ -148,7 +148,7 @@ ht-degree: 6%
 ### 新增篩選器至新體驗中的路由（建議）
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要新增篩選的案例。
+1. Select是您想要新增篩選器的情境。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 在您要設定篩選的路徑上按一下左鍵。 這是路由器模組與路由的第一個模組之間的路徑。
 
@@ -169,10 +169,10 @@ ht-degree: 6%
 ### 新增篩選器至傳統體驗中的路由
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要新增篩選的案例。
+1. Select是您想要新增篩選器的情境。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 在您要設定篩選的路徑上按一下扳手圖示![扳手](assets/wrench-icon.png)。 這是路由器模組與路由的第一個模組之間的路徑。
-1. 選取&#x200B;**設定篩選器。**
+1. Select **設定篩選器。**
 1. 在顯示的面板的標籤欄位中，新增標籤。 此標籤會顯示在情境中。
 1. 設定篩選條件。
 
@@ -197,7 +197,7 @@ ht-degree: 6%
 ### 在新體驗中設定遞補路由（建議）
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要新增遞補路由的案例。
+1. Select是您要新增遞補路由的案例。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 在您要設定篩選的路徑上按一下左鍵。 這是路由器模組與路由的第一個模組之間的路徑。
 
@@ -215,10 +215,10 @@ ht-degree: 6%
 ### 在傳統體驗中設定遞補路由
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 案例]**&#x200B;索引標籤。
-1. 選取您要新增遞補路由的案例。
+1. Select是您要新增遞補路由的案例。
 1. 按一下情境上的任何位置，以輸入情境編輯器。
 1. 在您要設定篩選的路徑上按一下扳手圖示![扳手](assets/wrench-icon.png)。 這是路由器模組與路由的第一個模組之間的路徑。
-1. 選取&#x200B;**設定篩選器。**
+1. Select **設定篩選器。**
 1. 在顯示的面板的標籤欄位中，新增標籤。 此標籤會顯示在情境中。
 1. 啟用遞補路由核取方塊。
 
@@ -247,7 +247,7 @@ ht-degree: 6%
 
 摺疊路由器不會移除或停用任何專案。 搜尋、驗證、即時追蹤及執行歷程記錄會自動展開摺疊的路由器（當它們需要顯示路由器內部的模組時）。
 
-摺疊狀態會與情境一起儲存，並適用於復原和重做。 當您檢閱案例執行時，一律會顯示完整的案例。
+摺疊狀態僅為您儲存，因此不會變更其他使用者的情境。 如需詳細資訊，請參閱[您自己的情境配置](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#your-own-layout-of-a-scenario)。<!-- BECKY CHECK ME: The previous text said the folded state is saved with the scenario and works with undo and redo. The new handoff says folding is now saved only for the user and undo/redo do not apply to layout changes. Confirm the undo/redo part for folding. --> 當您檢閱案例執行時，一律會顯示完整的案例。
 
 ## 範例： `if/else`使用案例
 

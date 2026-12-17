@@ -57,7 +57,7 @@ ht-degree: 30%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
+若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
 
 關於 Adobe Workfront Fusion 授權的資訊，請參閱 [Adobe Workfront Fusion 授權](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/license-automation-vs-integration.md)。
 
@@ -97,11 +97,11 @@ ht-degree: 30%
       <td>選取要連接至服務帳戶或者個人帳戶。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL Adobe IMS環境] （進階）</td>
-      <td>Select此為您認證發出存取權杖的Adobe IMS環境。 預設值為<b>[！UICONTROL Production]</b>。</td>
+      <td role="rowheader">[!UICONTROL Adobe IMS環境] （進階）</td>
+      <td>Select此為您認證發出存取權杖的Adobe IMS環境。 預設值為<b>[!UICONTROL Production]</b>。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL代表使用者]</td>
+      <td role="rowheader">[!UICONTROL 代表使用者]</td>
       <td>
        <p>輸入此連線代表的使用者，格式為<code>email:{email}</code>或<code>userid:{userGuid}</code>。</p>
        <p>上傳檔案需要此欄位。 對於其他作業則是選擇性的。 使用者必須與您的技術帳戶使用相同的帳戶，且必須加入允許清單。 如果您將此欄位留空，則會從存取權杖中取得呼叫者。</p>
@@ -112,7 +112,7 @@ ht-degree: 30%
       <td>從您的Adobe Developer Console認證輸入使用者端ID。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL使用者端密碼]</td>
+      <td role="rowheader">[!UICONTROL 使用者端密碼]</td>
       <td>從您的Adobe Developer Console認證輸入使用者端密碼。</td>
      </tr>
      <tr>
@@ -155,7 +155,7 @@ ht-degree: 30%
    <td> <p>如需有關將您的[!DNL Analyzer in Acrobat]帳戶連線到Workfront Fusion的說明，請參閱本文中的<a href="#connect-analyzer-in-acrobat-to-workfront-fusion" class="MCXref xref">在Acrobat中將Analyzer連線到Workfront Fusion</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL篩選運算式]</td>
+   <td role="rowheader">[!UICONTROL 篩選運算式]</td>
    <td>輸入或對應篩選運算式，作為[!DNL Analyzer in Acrobat] <code>FilterExpression</code>物件。 物件支援巢狀<code>andExpressions</code>或<code>filter</code>。</td> 
   </tr> 
   <tr> 
@@ -163,23 +163,23 @@ ht-degree: 30%
    <td>輸入或對應您希望模組在每個案例執行週期中傳回的最大檔案數量。 預設值為 <code>10</code>。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL檔案ID]</td>
+   <td role="rowheader">[!UICONTROL 檔案ID]</td>
    <td>針對您要尋找的每個檔案，按一下<b>新增專案</b>，然後輸入或對應檔案的識別碼。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL集合ID]</td>
+   <td role="rowheader">[!UICONTROL 集合ID]</td>
    <td>輸入或對應包含您要尋找之檔案的集合ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL聯結器ID]</td>
+   <td role="rowheader">[!UICONTROL 聯結器ID]</td>
    <td>輸入或對應檔案來源之聯結器的ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL屬性ID]</td>
+   <td role="rowheader">[!UICONTROL 屬性ID]</td>
    <td>針對您想要篩選檔案的每個屬性，按一下<b>新增專案</b>，然後輸入或對應屬性的識別碼。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL狀態]</td>
+   <td role="rowheader">[!UICONTROL 狀態]</td>
    <td>針對您想要篩選檔案的每個處理狀態，按一下<b>新增專案</b>並選取狀態。</td> 
   </tr> 
  </tbody> 
@@ -202,7 +202,7 @@ ht-degree: 30%
    <td>輸入或對應您要擷取其詳細資訊和擷取值的檔案ID。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL集合ID]</td>
+   <td role="rowheader">[!UICONTROL 集合ID]</td>
    <td>輸入或對應包含檔案的集合ID。</td> 
   </tr> 
  </tbody> 
@@ -229,7 +229,7 @@ ht-degree: 30%
    <td>從先前的模組中選取來源檔案，或對應來源檔案的名稱和資料。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL集合ID]</td>
+   <td role="rowheader">[!UICONTROL 集合ID]</td>
    <td>針對您想要新增檔案的每個集合，按一下<b>新增專案</b>，然後輸入或對應集合的ID。</td> 
   </tr> 
  </tbody> 
@@ -254,19 +254,19 @@ ht-degree: 30%
    <td> <p>如需有關將您的[!DNL Analyzer in Acrobat]帳戶連線到Workfront Fusion的說明，請參閱本文中的<a href="#connect-analyzer-in-acrobat-to-workfront-fusion" class="MCXref xref">在Acrobat中將Analyzer連線到Workfront Fusion</a>。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL Include]</td>
+   <td role="rowheader">[!UICONTROL Include]</td>
    <td>針對您要在回應中包含的每個屬性來源，按一下<b>新增專案</b>，然後輸入或對應來源。 如果您未新增任何專案，模組會預設為<code>user</code>。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL展開]</td>
+   <td role="rowheader">[!UICONTROL 展開]</td>
    <td>針對您要在回應中包含的每個其他欄位，按一下<b>新增專案</b>，然後輸入或對應欄位。 如果您未新增任何內容，回應不會展開。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL排除]</td>
+   <td role="rowheader">[!UICONTROL 排除]</td>
    <td>針對您想要從回應中排除的每個屬性狀態，按一下[新增專案] </b>，然後輸入或對應該狀態。 <b>如果您未新增任何屬性，則不會排除任何屬性。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[！UICONTROL集合ID]</td>
+   <td role="rowheader">[!UICONTROL 集合ID]</td>
    <td>輸入或對應集合的ID (UUID)，以篩選屬性。</td> 
   </tr> 
  </tbody> 

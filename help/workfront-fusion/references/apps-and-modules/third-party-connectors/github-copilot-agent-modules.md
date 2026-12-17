@@ -58,7 +58,7 @@ ht-degree: 10%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
+若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
 
 關於 Adobe Workfront Fusion 授權的資訊，請參閱 [Adobe Workfront Fusion 授權](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/license-automation-vs-integration.md)。
 
@@ -99,7 +99,7 @@ ht-degree: 10%
       <td>輸入此連線的名稱。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL允許私人存放庫存取]</td>
+      <td role="rowheader">[!UICONTROL 允許私人存放庫存取]</td>
       <td>
        <p>選填。 此選項預設為關閉。 如果您只使用Fusion</b>執行模式中的<b>等待，請將其關閉。</p>
        <p>對於[!DNL GitHub] OAuth應用程式，啟用此選項會要求廣泛的<code>repo</code>範圍。 它不會只授與您在本模組中命名的存放庫存取權。</p>
@@ -111,7 +111,7 @@ ht-degree: 10%
       <td>選擇性進階欄位。 若要使用自訂[!DNL GitHub] OAuth使用者端，請在這裡輸入其使用者端ID及其使用者端密碼。 若要使用Workfront Fusion OAuth使用者端，請將此欄位和使用者端密碼留空。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL使用者端密碼]</td>
+      <td role="rowheader">[!UICONTROL 使用者端密碼]</td>
       <td>選擇性進階欄位。 如果您輸入使用者端ID，請輸入自訂[!DNL GitHub] OAuth使用者端的使用者端密碼。 切勿在提示、範例、熒幕擷取畫面或支援訊息中包含使用者端密碼。</td>
      </tr>
     </tbody>
@@ -159,43 +159,43 @@ ht-degree: 10%
  <col>
  <tbody>
   <tr>
-   <td role="rowheader">[！UICONTROL Authentication]</td>
-   <td>Select您要使用的連線型別： <b>[！UICONTROL GitHub OAuth]</b> （預設）或<b>[！UICONTROL GitHub微調權杖]</b>。</td>
+   <td role="rowheader">[!UICONTROL Authentication]</td>
+   <td>Select您要使用的連線型別： <b>[!UICONTROL GitHub OAuth]</b> （預設）或<b>[!UICONTROL GitHub微調權杖]</b>。</td>
   </tr>
   <tr>
    <td role="rowheader">[!UICONTROL 連線]</td>
    <td>Select您所選取型別的[!DNL GitHub]連線。 如需有關將[!DNL GitHub Copilot Agent]連線至Workfront Fusion的說明，請參閱本文中的<a href="#connect-github-copilot-agent-to-workfront-fusion" class="MCXref xref">將GitHub Copilot代理程式連線至Workfront Fusion</a>。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL提示]</td>
+   <td role="rowheader">[!UICONTROL 提示]</td>
    <td>
     <p>輸入或對應您要傳送的文字。 提示不得為空白，且不得大於32 KiB的UTF-8資料。 限制是以位元組為基礎，而非字元。</p>
     <p>提示已傳送至[!DNL GitHub]和[!DNL Copilot]。</p>
    </td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL模型]</td>
-   <td>Select模型。 模型清單取決於您的[!DNL GitHub]帳戶。 預設為<b>[！UICONTROL Automatic]</b>。 如果您選取<b>[！UICONTROL Automatic]</b>，模組不會報告使用了哪個模型。</td>
+   <td role="rowheader">[!UICONTROL 模型]</td>
+   <td>Select模型。 模型清單取決於您的[!DNL GitHub]帳戶。 預設為<b>[!UICONTROL Automatic]</b>。 如果您選取<b>[!UICONTROL Automatic]</b>，模組不會報告使用了哪個模型。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL執行模式]</td>
+   <td role="rowheader">[!UICONTROL 執行模式]</td>
    <td>
     <p>Select您希望模組如何執行：</p>
     <ul>
-     <li><p><b>[！UICONTROL Wait in Fusion]</b> （預設）：模組會等待文字回應，並讓後續模組可以使用。</p>
+     <li><p><b>[!UICONTROL Wait in Fusion]</b> （預設）：模組會等待文字回應，並讓後續模組可以使用。</p>
       <p>如需詳細資訊，請參閱<a href="#wait-in-fusion" class="MCXref xref">在Fusion中等待</a>。</p></li>
-     <li><p><b>[！UICONTROL Start on GitHub]</b>：模組會提交[!DNL GitHub]存放庫的工作，並在[!DNL GitHub]確認提示後傳回。 模組不會等待工作完成。</p>
+     <li><p><b>[!UICONTROL Start on GitHub]</b>：模組會提交[!DNL GitHub]存放庫的工作，並在[!DNL GitHub]確認提示後傳回。 模組不會等待工作完成。</p>
       <p>如需詳細資訊，請參閱<a href="#start-on-github" class="MCXref xref">在GitHub上啟動</a>。</p></li>
     </ul>
    </td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL GitHub存放庫]</td>
-   <td>如果您已選取<b>[！UICONTROL Start on GitHub]</b>，請以<code>owner/repository</code>的格式輸入存放庫。 請勿輸入URL或GitLab存放庫。</td>
+   <td role="rowheader">[!UICONTROL GitHub存放庫]</td>
+   <td>如果您已選取<b>[!UICONTROL Start on GitHub]</b>，請以<code>owner/repository</code>的格式輸入存放庫。 請勿輸入URL或GitLab存放庫。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL分支]</td>
-   <td>如果您已選取<b>[！UICONTROL Start on GitHub]</b>，請輸入要與工作關聯的[!DNL GitHub]分支名稱。 如果您將此欄位留空，系統會使用預設分支。 此欄位不會建立分支。</td>
+   <td role="rowheader">[!UICONTROL 分支]</td>
+   <td>如果您已選取<b>[!UICONTROL Start on GitHub]</b>，請輸入要與工作關聯的[!DNL GitHub]分支名稱。 如果您將此欄位留空，系統會使用預設分支。 此欄位不會建立分支。</td>
   </tr>
  </tbody>
 </table>
@@ -215,7 +215,7 @@ ht-degree: 10%
 模組會針對您選取的存放庫提交提示，並在[!DNL GitHub]確認提交時傳回。
 
 * 狀態為<code>的結果</code> 並不表示工作已完成。 也不表示已建立分支、認可或提取請求。
-* 根據您的[!DNL GitHub]許可權和原則，[!DNL GitHub]的遠端代理程式可能會使用工具並變更存放庫。 Fusion ]**中**[!UICONTROL &#x200B;等待的純文字限制不適用於此模式。
+* 根據您的[!DNL GitHub]許可權和原則，[!DNL GitHub]的遠端代理程式可能會使用工具並變更存放庫。 Fusion **中**&#x200B;等待的純文字限制不適用於此模式。
 * [!DNL GitHub]會在提交後管理工作的執行階段和保留。 停止Workfront Fusion案例不會取消遠端工作。
 * 沒有模組可取消遠端工作。 Workfront Fusion不會自動重試開始提交。
 
@@ -242,55 +242,55 @@ ht-degree: 10%
    <td><b>說明</b></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL執行ID]</td>
+   <td role="rowheader">[!UICONTROL 執行ID]</td>
    <td>是</td>
    <td>是</td>
    <td>對於「在Fusion中等待」，則為本機工作階段的ID。 對於在GitHub上開始，為已提交的[!DNL GitHub]任務的ID。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL聯結器狀態]</td>
+   <td role="rowheader">[!UICONTROL 聯結器狀態]</td>
    <td><code>completed</code></td>
    <td><code>submitted</code></td>
    <td>模組結果。 這不是[!DNL GitHub]任務的最終狀態。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL回應文字（等待）]</td>
+   <td role="rowheader">[!UICONTROL 回應文字（等待）]</td>
    <td>是</td>
    <td>無</td>
    <td>[!DNL Copilot]產生的文字。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL要求的模型（等待）]</td>
+   <td role="rowheader">[!UICONTROL 要求的模型（等待）]</td>
    <td>是</td>
    <td>無</td>
    <td>請求的模型ID。 它可能是<code>auto</code>。 它不一定是[!DNL GitHub]使用的模型。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL GitHub存放庫]</td>
+   <td role="rowheader">[!UICONTROL GitHub存放庫]</td>
    <td>無</td>
    <td>是</td>
    <td>您輸入的存放庫。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL GitHub工作URL （若已提供）]</td>
+   <td role="rowheader">[!UICONTROL GitHub工作URL （若已提供）]</td>
    <td>無</td>
    <td>有時</td>
    <td>[!DNL GitHub]提供任務的URL時。 請勿從執行ID建置任務URL。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL開始於]</td>
+   <td role="rowheader">[!UICONTROL 開始於]</td>
    <td>是</td>
    <td>無</td>
    <td>作業開始的時間。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL完成於（等待）]</td>
+   <td role="rowheader">[!UICONTROL 完成於（等待）]</td>
    <td>是</td>
    <td>無</td>
    <td>回應完成的時間。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL提交於（開始）]</td>
+   <td role="rowheader">[!UICONTROL 提交於（開始）]</td>
    <td>無</td>
    <td>是</td>
    <td>提交工作的時間。 這不是工作完成的時間。</td>
@@ -311,20 +311,20 @@ ht-degree: 10%
  <col>
  <tbody>
   <tr>
-   <td role="rowheader">[！UICONTROL Authentication]</td>
-   <td>Select您要使用的連線型別： <b>[！UICONTROL GitHub OAuth]</b>或<b>[！UICONTROL GitHub微調權杖]</b>。</td>
+   <td role="rowheader">[!UICONTROL Authentication]</td>
+   <td>Select您要使用的連線型別： <b>[!UICONTROL GitHub OAuth]</b>或<b>[!UICONTROL GitHub微調權杖]</b>。</td>
   </tr>
   <tr>
    <td role="rowheader">[!UICONTROL 連線]</td>
    <td>Select [!DNL GitHub]連線。 [!DNL GitHub]身分必須能夠檢視任務和存放庫。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL GitHub存放庫]</td>
+   <td role="rowheader">[!UICONTROL GitHub存放庫]</td>
    <td>以<code>owner/repository</code>的格式輸入任務所在的存放庫。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL執行ID]</td>
-   <td>輸入或對映<b>[！UICONTROL處理序啟動工作時傳回的提示]</b>模組所傳回的執行識別碼。</td>
+   <td role="rowheader">[!UICONTROL 執行ID]</td>
+   <td>輸入或對映<b>[!UICONTROL 處理序啟動工作時傳回的提示]</b>模組所傳回的執行識別碼。</td>
   </tr>
  </tbody>
 </table>
@@ -336,27 +336,27 @@ ht-degree: 10%
  <col>
  <tbody>
   <tr>
-   <td role="rowheader">[！UICONTROL執行ID]</td>
+   <td role="rowheader">[!UICONTROL 執行ID]</td>
    <td>您要求的執行ID。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL GitHub存放庫]</td>
+   <td role="rowheader">[!UICONTROL GitHub存放庫]</td>
    <td>您選取的存放庫。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL提供者狀態可用]</td>
+   <td role="rowheader">[!UICONTROL 提供者狀態可用]</td>
    <td><code>true</code> 如果[!DNL GitHub]提供了工作狀態。 否則<code>false</code>。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL GitHub任務狀態]</td>
+   <td role="rowheader">[!UICONTROL GitHub任務狀態]</td>
    <td>任務狀態，與[!DNL GitHub]報告的一模一樣。 如果沒有可用狀態，則不會傳回此欄位。 遺失或閒置狀態並不表示工作已完成。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL開始於]</td>
+   <td role="rowheader">[!UICONTROL 開始於]</td>
    <td>[!DNL GitHub]報告任務開始的時間。</td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL更新於]</td>
+   <td role="rowheader">[!UICONTROL 更新於]</td>
    <td>[!DNL GitHub]報告上次修改工作的時間。</td>
   </tr>
  </tbody>
@@ -373,7 +373,7 @@ ht-degree: 10%
 1. 執行模組。
 1. 在下一個模組中，對應&#x200B;**[!UICONTROL 資料]** > **[!UICONTROL 回應文字（等待）]**。
 
-回應的措辭不盡相同。 對於需要檢查存放庫或建立認可的要求，請勿在Fusion ]**中使用**[!UICONTROL &#x200B;等待。
+回應的措辭不盡相同。 對於需要檢查存放庫或建立認可的要求，請勿在Fusion **中使用**&#x200B;等待。
 
 ## 逾時
 

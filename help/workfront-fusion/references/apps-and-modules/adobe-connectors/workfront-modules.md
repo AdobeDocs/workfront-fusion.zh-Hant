@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d3bb4ef202fd92ab7663ad5c2816c70e8bab6685
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '7773'
-ht-degree: 89%
+source-wordcount: '7943'
+ht-degree: 87%
 ---
 # Adobe Workfront 模組
 
@@ -78,19 +78,20 @@ ht-degree: 89%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
-## 將 Workfront 連接至 Workfront Fusion
+## 建立和管理Workfront連線 {#connect-workfront-to-workfront-fusion}
 
-您可以直接從 Workfront Fusion 模組內部建立與 Workfront 帳戶的連線。
+您可以直接從 Workfront Fusion 模組內部建立與 Workfront 帳戶的連線。 建立連線後，您可以編輯連線。
 
 新的連線以及您重新授權的連線，請使用您的Adobe帳戶（Adobe IMS或Experience Cloud登入）登入。 他們不使用Workfront OAuth2應用程式。
 
 * [使用您的Adobe帳戶連線Workfront](#connect-to-workfront-using-your-adobe-account)
 * [重新授權現有連線](#reauthorize-an-existing-connection)
 * [使用伺服器對伺服器連線連接 Workfront](#connect-to-workfront-using-a-server-to-server-connection)
+* [編輯Workfront連線](#edit-a-workfront-connection)
 
 ### 使用您的Adobe帳戶連線Workfront
 
@@ -128,7 +129,7 @@ ht-degree: 89%
         </td>
       </tr>
       <tr>
-        <td role="rowheader">[!UICONTROL 範圍] <i>（選擇性）</i></td>
+        <td role="rowheader">[！UICONTROL範圍] <i>（選擇性）</i></td>
         <td>輸入此連線的任何其他範圍。 將此欄位保留空白以使用預設範圍。</td>
       </tr>
       <tr>
@@ -211,6 +212,20 @@ ht-degree: 89%
 >
 >* Workfront API 的 OAuth 2.0 連線不再依賴 API 金鑰。
 >* 若要建立與 Workfront 沙箱環境的連線，您必須在該環境中建立 OAuth2 應用程式，然後在您的連線中使用該應用程式產生的用戶端 ID 和用戶端密碼。
+
+### 編輯Workfront連線
+
+您可以變更現有Workfront連線的設定，而不需要建立新連線。 您的案例會持續使用相同的連線。
+
+| 連線類型 | 您可以編輯的欄位 | 如何檢查新值 |
+| --- | --- | --- |
+| Adobe Workfront驗證 | 例證名稱，例證通道。 進階：使用者端ID、使用者端密碼、範圍、主機首碼、IMS通道 | 開啟登入視窗，您可在其中使用新設定登入Adobe。 |
+| Adobe Workfront伺服器對伺服器 | 執行個體名稱、執行個體通道、使用者端ID、使用者端密碼、範圍。 進階：主機首碼、IMS通道 | 向Adobe IMS請求具有新值的新Token。 不會開啟登入視窗。 |
+| Promise權杖驗證(oauth) | 使用者端ID，使用者端密碼 | 使用新值交換新代號。 不會開啟登入視窗。 |
+
+編輯Adobe Workfront連線也會套用至使用它的每個Workfront Planning案例。
+
+如需編輯連線的步驟，請參閱管理連線一文中的[編輯連線](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)。
 
 ## Workfront 模組及其欄位
 
@@ -295,16 +310,16 @@ ht-degree: 89%
        </td> 
      </tr> 
      <tr> 
-      <td>[!UICONTROL 啟用安全鉤點]</td> 
+      <td>[！UICONTROL啟用安全鉤點]</td> 
       <td>
        <p>選擇是否要為此webhook啟用authToken型安全性。</p><p>
        <b>注意</b>：自2026年8月23日起，Fusion將依預設為所有Workfront &gt;觀看活動模組（包括現有模組）啟用authToken型安全性。 如果特定的webhook中斷，或由於相容性原因需要停用此功能，您可以關閉「啟用安全鉤點」選項。</p>
        </td> 
      </tr> 
      <tr> 
-      <td>[!UICONTROL 自訂權杖]</td> 
+      <td>[！UICONTROL自訂權杖]</td> 
       <td>
-       <p>（選用）如果[!UICONTROL 啟用安全鉤點]設為[!UICONTROL 是]，您可以輸入自己的Token值來保護webhook。 如果您將此欄位留空，Fusion會自動為您產生代號。</p>
+       <p>（選用）如果[！UICONTROL啟用安全鉤點]設為[！UICONTROL是]，您可以輸入自己的Token值來保護webhook。 如果您將此欄位留空，Fusion會自動為您產生代號。</p>
        </td> 
      </tr> 
     </tbody> 
@@ -1069,7 +1084,7 @@ Workfront 最近發行新版本的事件訂閱服務。 新版本並非對 Workf
 
 關於事件訂閱新版本的詳細資訊，請參閱 Workfront 文件中的[事件訂閱版本設定](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/adobe-workfront-api/event-subscriptions/event-subs-versioning)
 
-關於在事件訂閱升級期間保留 Workfront Fusion 情境的資源，包括網路研討會錄影，請參閱[在事件訂閱 V2 升級期間保留 Fusion 情境](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182?profile.language=zh-Hant)。
+關於在事件訂閱升級期間保留 Workfront Fusion 情境的資源，包括網路研討會錄影，請參閱[在事件訂閱 V2 升級期間保留 Fusion 情境](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182)。
 
 <table style="table-layout:auto">
  <col> 
@@ -2385,7 +2400,7 @@ See a list of the Workfront object types for which you can use this module in [W
 >
 >   關於事件訂閱新版本的詳細資訊，請參閱 Workfront 文件中的[事件訂閱版本設定](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/adobe-workfront-api/event-subscriptions/event-subs-versioning)
 >
->   關於在事件訂閱升級期間保留 Workfront Fusion 情境的資源，包括網路研討會錄影，請參閱[在事件訂閱 V2 升級期間保留 Fusion 情境](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182?profile.language=zh-Hant)。
+>   關於在事件訂閱升級期間保留 Workfront Fusion 情境的資源，包括網路研討會錄影，請參閱[在事件訂閱 V2 升級期間保留 Fusion 情境](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182)。
 
 Workfront [!UICONTROL 監視事件]模組會根據在 Workfront API 中建立事件訂閱的 Webhook 觸發情境。 事件訂閱是一個資料集，用於決定哪些事件要傳送至 Webhook。 例如，若您設定監視問題的[!UICONTROL 監視事件]模組，則事件訂閱只會傳送與問題相關的事件。
 

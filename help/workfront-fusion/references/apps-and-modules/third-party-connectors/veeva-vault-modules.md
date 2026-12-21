@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '4415'
+source-wordcount: '4612'
 ht-degree: 13%
 ---
 # Veeva Vault 模組
@@ -61,7 +61,7 @@ ht-degree: 13%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 關於 Adobe Workfront Fusion 授權的資訊，請參閱 [Adobe Workfront Fusion 授權](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/license-automation-vs-integration.md)。
 
@@ -71,9 +71,13 @@ ht-degree: 13%
 
 若要使用Veeva Vault模組，您必須擁有Veeva Vault帳戶。
 
-## 將Veeva Vault連線至Workfront Fusion
+## 建立和管理Veeva儲存庫連線 {#connect-veeva-vault-to-workfront-fusion}
 
-您可以直接從Veeva Vault模組內建立與Veeva Vault帳戶的連線。
+您可以直接從Veeva Vault模組內建立與Veeva Vault帳戶的連線。 建立連線後，您可以編輯連線。
+
+* [使用使用者名稱和密碼連線至Veeva Vault](#connect-to-veeva-vault-using-a-username-and-password)
+* [使用OAuth2驗證連線至Veeva Vault](#connect-to-veeva-vault-using-oauth2-authentication)
+* [編輯Veeva儲存庫連線](#edit-a-veeva-vault-connection)
 
 建立連線時，您可以選取是否使用密碼，或是否使用OAuth2驗證。 有兩種OAuth2連線型別。 一個使用使用者端憑證授權型別，另一個使用授權碼授權型別。
 
@@ -188,6 +192,22 @@ Veeva Vault有兩種OAuth2連線型別。 Select符合您驗證需求的連線�
 
 1. 按一下「**[!UICONTROL 繼續]**」來建立連線並返回模組。
 
+
+### 編輯Veeva儲存庫連線
+
+您可以變更現有Veeva Vault連線的設定，而不需要建立新連線。 您的案例會持續使用相同的連線。
+
+| 連線類型 | 您可以編輯的欄位 | 如何檢查新值 |
+| --- | --- | --- |
+| Veeva使用者名稱密碼 | 使用者名稱、密碼、儲存庫DNS | 使用新值登入儲存庫。 不會開啟登入視窗。 |
+| Veeva Oauth 2 | 使用者端識別碼、使用者端密碼、設定檔ID、儲存庫DNS。 進階：工作階段到期時間（分鐘） | 要求具有新值的新工作階段。 不會開啟登入視窗。 |
+| Veeva Oauth 2 （授權碼） | 使用者端識別碼、使用者端密碼、設定檔ID、儲存庫DNS。 進階：工作階段到期時間（分鐘） | 開啟登入視窗，您可在此使用新設定登入您的身分提供者。 |
+
+>[!NOTE]
+>
+>在編輯表單中，「Veeva密碼」和「Veeva使用者端密碼」欄位一律空白。 即使您正在變更其他專案，也必須再次輸入。
+
+如需編輯連線的步驟，請參閱管理連線一文中的[編輯連線](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)。
 
 ## Veeva Vault模組及其欄位
 

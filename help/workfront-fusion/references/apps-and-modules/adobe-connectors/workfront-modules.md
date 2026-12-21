@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d3bb4ef202fd92ab7663ad5c2816c70e8bab6685
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '7773'
-ht-degree: 89%
+source-wordcount: '7943'
+ht-degree: 87%
 ---
 # Adobe Workfront 模組
 
@@ -82,15 +82,16 @@ ht-degree: 89%
 
 +++
 
-## 將 Workfront 連接至 Workfront Fusion
+## 建立和管理Workfront連線 {#connect-workfront-to-workfront-fusion}
 
-您可以直接從 Workfront Fusion 模組內部建立與 Workfront 帳戶的連線。
+您可以直接從 Workfront Fusion 模組內部建立與 Workfront 帳戶的連線。 建立連線後，您可以編輯連線。
 
 新的連線以及您重新授權的連線，請使用您的Adobe帳戶（Adobe IMS或Experience Cloud登入）登入。 他們不使用Workfront OAuth2應用程式。
 
 * [使用您的Adobe帳戶連線Workfront](#connect-to-workfront-using-your-adobe-account)
 * [重新授權現有連線](#reauthorize-an-existing-connection)
 * [使用伺服器對伺服器連線連接 Workfront](#connect-to-workfront-using-a-server-to-server-connection)
+* [編輯Workfront連線](#edit-a-workfront-connection)
 
 ### 使用您的Adobe帳戶連線Workfront
 
@@ -211,6 +212,20 @@ ht-degree: 89%
 >
 >* Workfront API 的 OAuth 2.0 連線不再依賴 API 金鑰。
 >* 若要建立與 Workfront 沙箱環境的連線，您必須在該環境中建立 OAuth2 應用程式，然後在您的連線中使用該應用程式產生的用戶端 ID 和用戶端密碼。
+
+### 編輯Workfront連線
+
+您可以變更現有Workfront連線的設定，而不需要建立新連線。 您的案例會持續使用相同的連線。
+
+| 連線類型 | 您可以編輯的欄位 | 如何檢查新值 |
+| --- | --- | --- |
+| Adobe Workfront驗證 | 例證名稱，例證通道。 進階：使用者端ID、使用者端密碼、範圍、主機首碼、IMS通道 | 開啟登入視窗，您可在其中使用新設定登入Adobe。 |
+| Adobe Workfront伺服器對伺服器 | 執行個體名稱、執行個體通道、使用者端ID、使用者端密碼、範圍。 進階：主機首碼、IMS通道 | 向Adobe IMS請求具有新值的新Token。 不會開啟登入視窗。 |
+| Promise權杖驗證(oauth) | 使用者端ID，使用者端密碼 | 使用新值交換新代號。 不會開啟登入視窗。 |
+
+編輯Adobe Workfront連線也會套用至使用它的每個Workfront Planning案例。
+
+如需編輯連線的步驟，請參閱管理連線一文中的[編輯連線](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)。
 
 ## Workfront 模組及其欄位
 

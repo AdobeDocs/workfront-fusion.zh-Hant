@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '6779'
-ht-degree: 32%
+source-wordcount: '6923'
+ht-degree: 31%
 ---
 
 # Adobe Workfront 規劃模組
@@ -82,14 +82,15 @@ Adobe Workfront Planning聯結器使用下列專案：
  </tbody> 
  </table>
 
-## 將Workfront Planning連線至Workfront Fusion
+## 建立和管理Workfront Planning連線 {#connect-workfront-planning-to-workfront-fusion}
 
 Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
 
-您可以直接從Workfront Planning Fusion模組內建立與Workfront Planning帳戶的連線。
+您可以直接從Workfront Planning Fusion模組內建立與Workfront Planning帳戶的連線。 建立連線後，您可以編輯連線。
 
 * [使用使用者端ID和使用者端密碼連線至Workfront Planning](#connect-to-workfront-planning-using-client-id-and-client-secret)
 * [使用伺服器對伺服器連線來連線至Workfront Planning](#connect-to-workfront--planning-using-a-server-to-server-connection)
+* [編輯Workfront規劃連線](#edit-a-workfront-planning-connection)
 
 ### 使用使用者端ID和使用者端密碼連線至Workfront Planning
 
@@ -105,7 +106,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <tr>
         <td role="rowheader">[!UICONTROL 連線類型]</td>
         <td>
-          <p>選取<b>Adobe Workfront驗證</b>連線。</p>
+          <p>Select <b>Adobe Workfront驗證</b>連線。</p>
         </td>
       </tr>
       <tr>
@@ -205,6 +206,19 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
 >* Workfront API 的 OAuth 2.0 連線不再依賴 API 金鑰。
 >* 若要建立與 Workfront 沙箱環境的連線，您必須在該環境中建立 OAuth2 應用程式，然後在您的連線中使用該應用程式產生的用戶端 ID 和用戶端密碼。
 
+### 編輯Workfront規劃連線
+
+Workfront Planning會使用Adobe Workfront連線，因此編輯Adobe Workfront連線也會套用至使用它的每個Workfront Planning案例。 您的案例會持續使用相同的連線。
+
+<!-- BECKY CHECK ME: The wiki says Workfront Planning uses the Adobe Workfront connections (Adobe Workfront auth and Server-to-Server), and does not list the Planning 'Client ID and Client secret' connection type. Confirm that Planning connections can be edited and which types. -->
+
+| 連線類型 | 您可以編輯的欄位 | 如何檢查新值 |
+| --- | --- | --- |
+| Adobe Workfront驗證 | 例證名稱，例證通道。 進階：使用者端ID、使用者端密碼、範圍、主機首碼、IMS通道 | 開啟登入視窗，您可在其中使用新設定登入Adobe。 |
+| Adobe Workfront伺服器對伺服器 | 執行個體名稱、執行個體通道、使用者端ID、使用者端密碼、範圍。 進階：主機首碼、IMS通道 | 向Adobe IMS請求具有新值的新Token。 不會開啟登入視窗。 |
+
+如需編輯連線的步驟，請參閱管理連線一文中的[編輯連線](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)。
+
 ## [!DNL Adobe Workfront Planning]版本2模組及其欄位
 
 >[!IMPORTANT]
@@ -260,7 +274,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>顏色</p>
       </td>
-      <td>選取您要用來代表新記錄型別的顏色</td> 
+      <td>Select您要用來代表新記錄型別的色彩</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -356,7 +370,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要更新的工作區。</td> 
+      <td>Select您要更新的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -374,7 +388,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>顏色</p>
       </td>
-      <td>選取您要用來代表新記錄型別的顏色</td> 
+      <td>Select您要用來代表新記錄型別的色彩</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -398,7 +412,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>記錄型別區段&gt;覆寫</p>
       </td>
-      <td>選取是否以模組中的區段取代現有區段。 如果沒有，則會將模組中的區段新增至現有的區段清單中。</td> 
+      <td>Select是否要以模組中的部分取代現有部分。 如果沒有，則會將模組中的區段新增至現有的區段清單中。</td> 
     </tr>
   </tbody>
 </table>
@@ -430,7 +444,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要建立記錄型別的工作區。</td> 
+      <td>Select您想要建立記錄型別的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -454,7 +468,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>顏色</p>
       </td>
-      <td>選取您要用來代表新記錄型別的顏色</td> 
+      <td>Select您要用來代表新記錄型別的色彩</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -502,7 +516,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取工作區。 此模組將傳回可新增至此工作區的全域記錄型別。</td> 
+      <td>Select工作區。 此模組將傳回可新增至此工作區的全域記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -550,7 +564,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要擷取記錄型別的工作區。</td> 
+      <td>Select您想要擷取其記錄型別的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -598,13 +612,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要更新記錄型別的工作區。</td> 
+      <td>Select您想要更新記錄型別的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要更新記錄型別的工作區。</td> 
+      <td>Select您想要更新記錄型別的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -634,7 +648,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>顏色</p>
       </td>
-      <td>選取您要用來代表新記錄型別的顏色</td> 
+      <td>Select您要用來代表新記錄型別的色彩</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -646,7 +660,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>可與Workspace ID連結&gt;覆寫</p>
       </td>
-      <td>選取是否要以模組中的工作區取代現有工作區。 如果否，則來自模組的工作區會新增至現有的工作區清單中。</td> 
+      <td>Select是否要以模組中的工作區取代現有工作區。 如果否，則來自模組的工作區會新增至現有的工作區清單中。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -658,7 +672,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>已授權建立動態記錄型別&gt;覆寫</p>
       </td>
-      <td>選取是否以模組中的主題取代現有主題。 如果沒有，則會將模組中的主題新增至現有主題清單。</td> 
+      <td>Select是否要以模組中的主題取代現有主題。 如果沒有，則會將模組中的主題新增至現有主題清單。</td> 
     </tr>
   </tbody>
 </table>
@@ -694,7 +708,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要建立記錄的工作區。</td> 
+      <td>Select您要建立記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -704,9 +718,9 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">
-        <p>選取要對應的欄位</p>
+        <p>要對應的Select欄位</p>
       </td>
-      <td>選取建立模組時您想要提供值的欄位。</td> 
+      <td>Select是您建立模組時，想要提供值的欄位。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -735,7 +749,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要建立記錄的工作區。</td> 
+      <td>Select您要建立記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -810,13 +824,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要擷取之記錄的工作區。</td> 
+      <td>Select包含您要擷取之記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要傳回的記錄型別。</td> 
+      <td>Select您要傳回的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -843,25 +857,25 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要移動之記錄的工作區。</td> 
+      <td>Select包含您要移動之記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要移動的記錄型別。</td> 
+      <td>Select您要移動的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要移動之記錄的工作區。</td> 
+      <td>Select包含您要移動之記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要移動之記錄的工作區。</td> 
+      <td>Select包含您要移動之記錄的工作區。</td> 
     </tr>
   </tbody>
 </table>
@@ -882,19 +896,19 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要擷取之記錄的工作區。</td> 
+      <td>Select包含您要擷取之記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取包含您要擷取之記錄的記錄型別。</td> 
+      <td>Select包含您要擷取之記錄的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>選取要對應的欄位</p>
+        <p>要對應的Select欄位</p>
       </td>
-      <td>選取您要在其中更新值的欄位。</td> 
+      <td>Select您要在其中更新值的欄位。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -923,13 +937,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要擷取之記錄的工作區。</td> 
+      <td>Select包含您要擷取之記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取包含您要擷取之記錄的記錄型別。</td> 
+      <td>Select包含您要擷取之記錄的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -957,13 +971,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要更新之記錄的工作區。</td> 
+      <td>Select包含您要更新之記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄型別ID]</p>
       </td>
-      <td>選取您要更新的記錄型別。</td> 
+      <td>Select您要更新的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -973,9 +987,9 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">
-        <p>選取要對應的欄位</p>
+        <p>要對應的Select欄位</p>
       </td>
-      <td>選取您要在其中更新值的欄位。</td> 
+      <td>Select您要在其中更新值的欄位。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1006,13 +1020,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要更新之記錄的工作區。</td> 
+      <td>Select包含您要更新之記錄的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄型別ID]</p>
       </td>
-      <td>選取您要更新的記錄型別。</td> 
+      <td>Select您要更新的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1053,13 +1067,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要建立欄位的工作區。</td> 
+      <td>Select您要建立欄位的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要建立欄位的記錄型別。</td> 
+      <td>Select您要建立欄位的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1077,7 +1091,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>欄位類型</p>
       </td>
-      <td>選取欄位的資料型別。</td> 
+      <td>Select欄位的資料型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1146,13 +1160,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含要傳回欄位的工作區。</td> 
+      <td>Select包含您要傳回欄位的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要傳回欄位的記錄型別。</td> 
+      <td>Select您要傳回欄位的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1179,13 +1193,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL 資源型別]</p>
       </td>
-      <td>選取包含要更新欄位的資源型別。</td> 
+      <td>Select包含您要更新欄位的資源型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 欄位ID]</p>
       </td>
-      <td>選取您要更新的欄位。</td> 
+      <td>Select您要更新的欄位。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1233,13 +1247,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要建立檢視的工作區。</td> 
+      <td>Select是您要建立檢視的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要建立檢視的記錄型別。</td> 
+      <td>Select您要為其建立檢視的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1251,7 +1265,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>檢視類型</p>
       </td>
-      <td>選取新檢視是表格、時間表或行事曆檢視。</td> 
+      <td>Select新檢視是表格、時間軸或行事曆檢視。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1326,13 +1340,13 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取包含您要擷取之檢視的工作區。</td> 
+      <td>Select包含您要擷取之檢視的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取包含要擷取之檢視的記錄型別。</td> 
+      <td>Select包含您要擷取之檢視的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1359,19 +1373,19 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>選取您要更新檢視的工作區。</td> 
+      <td>Select您要更新檢視的工作區。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要更新檢視表的記錄型別。</td> 
+      <td>Select您要更新其檢視的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>檢視 ID</p>
       </td>
-      <td>選取您要更新的檢視。</td> 
+      <td>Select您要更新的檢視。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1441,7 +1455,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL 資源型別]</p>
       </td>
-      <td>選取您要擷取資訊的資源型別。</td> 
+      <td>Select您要擷取資訊的資源型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1468,7 +1482,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL 資源型別]</p>
       </td>
-      <td>選取您要擷取許可權的資源型別。</td> 
+      <td>Select您要擷取許可權的資源型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1495,7 +1509,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL 資源型別]</p>
       </td>
-      <td>選取您要擷取資訊的資源型別。</td> 
+      <td>Select您要擷取資訊的資源型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1522,7 +1536,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL 資源型別]</p>
       </td>
-      <td>選取您要建立或更新存取要求的資源型別。</td> 
+      <td>Select您要建立或更新存取要求的資源型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1631,7 +1645,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
   <tbody>
     <tr>
       <td role="rowheader">[!UICONTROL Webhook]</td>
-      <td>選取您要使用的webhook，或按一下「新增」以建立新的webhook。</td>
+      <td>Select您要使用的webhook，或按一下「新增」以建立新的。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 連線]</td>
@@ -1639,15 +1653,15 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 物件類型]</td>
-      <td>選取您要監視記錄、記錄型別或工作區。</td>
+      <td>Select以瞭解您是否要觀看記錄、記錄型別或工作區。</td>
     </tr>
     <tr>
       <td role="rowheader">要觀看的[!UICONTROL 物件]</td>
-      <td>選取您要監視新記錄、更新的記錄、新記錄和更新的記錄，還是刪除的記錄。</td>
+      <td>Select不論您是要觀看新記錄、更新記錄、新記錄和更新記錄，還是刪除記錄。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 組態型別]</td>
-      <td>選取您要簡單設定還是進階設定。 <p>如需進階設定的詳細資訊，請參閱本文章中的<a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >觀看事件模組</a>中的進階邏輯範例。</td>
+      <td>無論您是要簡單設定還是進階設定，Select都可以。 <p>如需進階設定的詳細資訊，請參閱本文章中的<a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >觀看事件模組</a>中的進階邏輯範例。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 狀態]</td>
@@ -1667,7 +1681,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">要觀看的[!UICONTROL 物件]</td>
-      <td>選取是否要監視新專案。 更新、新增和更新或刪除的記錄。</td>
+      <td>Select是否觀看新影片。 更新、新增和更新或刪除的記錄。</td>
     </tr>
     <tr>
       <td role="rowheader">
@@ -1740,7 +1754,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
   <tbody>
     <tr>
       <td role="rowheader">[!UICONTROL Webhook]</td>
-      <td>選取您要使用的webhook，或按一下「新增」以建立新的webhook。</td>
+      <td>Select您要使用的webhook，或按一下「新增」以建立新的。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 連線]</td>
@@ -1748,7 +1762,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 物件類型]</td>
-      <td>選取您要監視記錄、記錄型別或工作區。</td>
+      <td>Select以瞭解您是否要觀看記錄、記錄型別或工作區。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 狀態]</td>
@@ -1768,7 +1782,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">要觀看的[!UICONTROL 物件]</td>
-      <td>選取是否要監視新專案。 更新、新增和更新或刪除的記錄。</td>
+      <td>Select是否觀看新影片。 更新、新增和更新或刪除的記錄。</td>
     </tr>
     <tr>
       <td role="rowheader">
@@ -1885,7 +1899,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL 記錄類型]</p>
       </td>
-      <td>選取您要搜尋的記錄型別。</td> 
+      <td>Select您要搜尋的記錄型別。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1897,7 +1911,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
       <td role="rowheader">
         <p>[!UICONTROL 篩選條件]</p>
       </td>
-      <td>選取篩選條件：<ul><li><b>且</b><p>模組傳回符合您選取之欄位值的<b>所有</b>的記錄。</p></li><li><b>或</b><p>模組傳回符合您選取之欄位值的<b>任一</b>的記錄。</p></li></ul></td> 
+      <td>Select您的篩選條件：<ul><li><b>且</b><p>模組傳回符合您選取之欄位值的<b>所有</b>的記錄。</p></li><li><b>或</b><p>模組傳回符合您選取之欄位值的<b>任一</b>的記錄。</p></li></ul></td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1994,11 +2008,11 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Workspace]</td>
-      <td>選取或對映包含您要擷取之記錄的工作區。</td>
+      <td>Select或對應包含您要擷取之記錄的工作區。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL 記錄類型]</td>
-      <td>選取您要擷取的記錄型別。</td>
+      <td>Select您要擷取的記錄型別。</td>
     </tr>
     <!--
     <tr>
@@ -2025,7 +2039,7 @@ Workfront Planning聯結器使用OAuth 2.0連線至Workfront Planning。
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Workspace]</td>
-      <td>選取或對應包含您要擷取之記錄型別的工作區。</td>
+      <td>Select或對應包含您要擷取之記錄型別的工作區。</td>
     </tr>
   </tbody>
 </table>

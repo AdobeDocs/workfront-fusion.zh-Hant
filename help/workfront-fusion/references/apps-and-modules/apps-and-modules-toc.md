@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
+source-git-commit: 17e9a8162746f231b1751b34a50e705846812b36
 workflow-type: tm+mt
-source-wordcount: '557'
-ht-degree: 86%
+source-wordcount: '562'
+ht-degree: 85%
 ---
 # Fusion 應用程式及其模組參考資料：文章索引
 
@@ -69,6 +69,7 @@ Fusion 為許多 Adobe 產品和服務提供連接器。
 * [Adobe I/O Events 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-io-events-modules.md)
 * [Adobe InDesign 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/indesign-modules.md)
 * [Adobe Journey Optimizer 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-journey-optimizer-modules.md)
+* [Adobe Journey Optimizer MCP模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-journey-optimizer-mcp-modules.md)
 * [Adobe Lightroom 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-lightroom-modules.md)
 * [Adobe Marketo 模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-modules.md)
 * [Adobe Marketo Engage MCP模組](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-engage-mcp-module.md)

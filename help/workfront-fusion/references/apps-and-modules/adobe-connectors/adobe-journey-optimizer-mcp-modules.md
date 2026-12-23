@@ -56,7 +56,7 @@ ht-degree: 7%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
+若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
 
 關於 Adobe Workfront Fusion 授權的資訊，請參閱 [Adobe Workfront Fusion 授權](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/license-automation-vs-integration.md)。
 
@@ -156,27 +156,27 @@ ht-degree: 7%
    <td><p>如需有關將Adobe Journey Optimizer帳戶連線到Workfront Fusion的說明，請參閱本文中的<a href="#connect-adobe-journey-optimizer-mcp-to-workfront-fusion" class="MCXref xref">將Adobe Journey Optimizer MCP連線到Workfront Fusion</a>。</p><p>當您選取連線時，模組會載入工具欄位。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL沙箱名稱]</td>
+   <td role="rowheader">[!UICONTROL 沙箱名稱]</td>
    <td><p>選填。 輸入或對應您要讓提示在其中運作的Adobe Journey Optimizer沙箱的確切名稱。 這是文字欄位，不是清單。 如需詳細資訊，請參閱本文中的<a href="#sandbox-name" class="MCXref xref">沙箱名稱</a>。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL唯讀工具（伺服器提示）]</td>
-   <td><p>Select是Adobe Journey Optimizer MCP服務標籤為唯讀，且提示字元可以使用的工具。 可用的工具數量會顯示在欄位標籤中。 若要選取所有專案，請選取<b>[！UICONTROL Select all]</b>。 Select僅提供提示所需的工具。 此服務的唯讀標籤是提示，不能保證工具無法變更資料。</p></td>
+   <td role="rowheader">[!UICONTROL 唯讀工具（伺服器提示）]</td>
+   <td><p>Select是Adobe Journey Optimizer MCP服務標籤為唯讀，且提示字元可以使用的工具。 可用的工具數量會顯示在欄位標籤中。 若要選取所有專案，請選取<b>[!UICONTROL Select all]</b>。 Select僅提供提示所需的工具。 此服務的唯讀標籤是提示，不能保證工具無法變更資料。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL寫入工具（伺服器提示）]</td>
+   <td role="rowheader">[!UICONTROL 寫入工具（伺服器提示）]</td>
    <td><p>Select是提示可用來變更專案的工具，例如建立或更新專案。 可用的工具數量會顯示在欄位標籤中。 Select只有在您需要的動作需要而且您的業務流程授權時，才提供撰寫工具。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL具有未知許可權的工具]</td>
+   <td role="rowheader">[!UICONTROL 具有未知許可權的工具]</td>
    <td><p>只有在Adobe Journey Optimizer MCP服務提供其未標示為唯讀或寫入工具的工具時，才會顯示此欄位。 請先個別檢閱每個工具，然後再加以選取。 請勿假設這些工具是唯讀的。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL輸入提示]</td>
+   <td role="rowheader">[!UICONTROL 輸入提示]</td>
    <td><p>輸入或對應您希望AI執行的任務。 提示不得為空白。 最多可達10,000個JavaScript字串單位，在移除開頭和結尾的空格前計算。 有些字元（包括某些Emoji）會計為兩個單位。 指出確切的工作、工作所需的前後關聯，以及您想要的動作。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL LLM機碼] <i>（選擇性，進階）</i></td>
+   <td role="rowheader">[!UICONTROL LLM機碼] <i>（選擇性，進階）</i></td>
    <td>
     <p>Select是您AI提供者的金鑰。 如果您將此欄位留空，模組會使用Adobe Managed AI，您的Fusion管理員必須已設定它。 如需詳細資訊，請參閱本文中的<a href="#ai-provider" class="MCXref xref">AI提供者</a>。</p>
    </td>

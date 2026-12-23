@@ -1,9 +1,9 @@
 ---
 name: fusion-doc-request
 description: 處理來自的Fusion檔案請求 #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
+source-git-commit: fbb9fcd2a18859005b6fa6740f28da95647e2dc8
 workflow-type: tm+mt
-source-wordcount: '1927'
+source-wordcount: '1992'
 ht-degree: 0%
 ---
 
@@ -61,6 +61,7 @@ ht-degree: 0%
     明確檢查兩者，並確認新專案位於相同的清單中、位於相同的巢狀層級，因為其最接近的同層級文章位於每個檔案中 — 請勿假設將其新增至一個會遮蓋另一個專案。
 * 讓分支上的檔案變更保持未認可。 絕對不要執行`git commit`或`git add`，即使要求中間工作「完成」 — 使用者在檢閱變更後認可。
 * 此存放庫中的現有文章使用CRLF行結尾。 編輯時，保留CRLF。 `Edit`工具可能無法比對CRLF檔案中的多行文字，因此請使用指令碼進行變更（例如Python，讀取和寫入位元組並將`\n`轉換為`\r\n`），然後使用`git diff --ignore-cr-at-eol --stat`確認僅變更了預期的行。
+* 撰寫每個表格列和欄位說明，讓它獨立顯示。 讀者不可閱讀文章的其餘部分，因此請勿使用「該認證」、「上述」或「如先前所述」等參考資料。 重複該專案，例如「Adobe Developer Console伺服器對伺服器認證」，或透過連結指向它，例如「如[區段名稱] (link)中所述」。
 * 如果使用者分享UI熒幕擷圖，例如連線對話方塊，請使用該熒幕擷圖確認確切的標籤和欄位，並解析開啟的`BECKY CHECK ME`標幟。 這僅是參考資料，不會進入文章。
 
 ## 步驟4：建立Workfront工作

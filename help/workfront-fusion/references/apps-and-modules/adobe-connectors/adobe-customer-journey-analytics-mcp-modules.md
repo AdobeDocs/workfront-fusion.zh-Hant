@@ -58,7 +58,7 @@ AI提供者會處理提示，並選擇您允許的工具。 CJA憑證和AI提供
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
+若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
 
 關於 Adobe Workfront Fusion 授權的資訊，請參閱 [Adobe Workfront Fusion 授權](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/license-automation-vs-integration.md)。
 
@@ -104,7 +104,7 @@ AI提供者會處理提示，並選擇您允許的工具。 CJA憑證和AI提供
       <td>從Adobe Developer Console伺服器對伺服器認證輸入使用者端密碼。</td>
      </tr>
      <tr>
-      <td role="rowheader">[！UICONTROL IMS組織識別碼]</td>
+      <td role="rowheader">[!UICONTROL IMS組織識別碼]</td>
       <td>輸入與認證和您要使用的CJA組織相關聯的IMS組織ID。</td>
      </tr>
      <tr>
@@ -143,7 +143,7 @@ AI提供者會處理提示，並選擇您允許的工具。 CJA憑證和AI提供
  <col/>
  <tbody>
   <tr>
-   <td role="rowheader">[！UICONTROL LLM機碼] <i>（選擇性，進階）</i></td>
+   <td role="rowheader">[!UICONTROL LLM機碼] <i>（選擇性，進階）</i></td>
    <td>
     <p>Select是您AI提供者的金鑰。 只有在您的Fusion管理員已設定Adobe Managed AI時，才可將此欄位保留空白。</p>
     <ul>
@@ -158,23 +158,23 @@ AI提供者會處理提示，並選擇您允許的工具。 CJA憑證和AI提供
    <td><p>如需有關將Customer Journey Analytics帳戶連線到Workfront Fusion的說明，請參閱本文中的<a href="#connect-adobe-customer-journey-analytics-mcp-to-workfront-fusion" class="MCXref xref">將Adobe Customer Journey Analytics MCP連線到Workfront Fusion</a>。</p><p>當您選取連線時，模組會載入工具欄位。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL唯讀工具（伺服器提示）]</td>
-   <td><p>Select：提示可使用的唯讀工具。 可用的工具數量會顯示在欄位標籤中。 若要選取所有專案，請選取**[！UICONTROL Select all]**。</p></td>
+   <td role="rowheader">[!UICONTROL 唯讀工具（伺服器提示）]</td>
+   <td><p>Select：提示可使用的唯讀工具。 可用的工具數量會顯示在欄位標籤中。 若要選取所有專案，請選取&#x200B;**[!UICONTROL Select all]**。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL寫入工具（伺服器提示）]</td>
-   <td><p>Select：提示可用來變更專案的工具，例如建立或更新元件。 Select僅提供必要的工具。 可用的工具數量會顯示在欄位標籤中。 若要選取所有專案，請選取**[！UICONTROL Select all]**。</p></td>
+   <td role="rowheader">[!UICONTROL 寫入工具（伺服器提示）]</td>
+   <td><p>Select：提示可用來變更專案的工具，例如建立或更新元件。 Select僅提供必要的工具。 可用的工具數量會顯示在欄位標籤中。 若要選取所有專案，請選取&#x200B;**[!UICONTROL Select all]**。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL具有未知許可權的工具]</td>
+   <td role="rowheader">[!UICONTROL 具有未知許可權的工具]</td>
    <td><p>只有在部分工具沒有可辨識的唯讀註解時，才會出現此欄位。 啟用這些工具之前，請先檢閱這些工具。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL輸入提示]</td>
+   <td role="rowheader">[!UICONTROL 輸入提示]</td>
    <td><p>輸入或對映您希望AI執行的問題或操作。 提示最多可達10,000個JavaScript字串單位。 有些字元（包括某些Emoji）會計為兩個字元。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[！UICONTROL資料檢視ID]</td>
+   <td role="rowheader">[!UICONTROL 資料檢視ID]</td>
    <td><p>選填。 輸入或對映資料檢視的ID。 模組會通知AI模型在所需的工具中使用此ID。 這不會限制連線可存取的資料。 存取權由CJA控制。</p></td>
   </tr>
  </tbody>

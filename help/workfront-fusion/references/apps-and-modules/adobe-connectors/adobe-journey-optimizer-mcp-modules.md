@@ -74,7 +74,7 @@ ht-degree: 7%
 
 如需關於建立證明資料的資訊，請參閱：
 
-* [Adobe Journey Optimizer第一個API呼叫](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/connect-systems/apis/first-api-call)
+* [Adobe Journey Optimizer第一個API呼叫](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/connect-systems/apis/first-api-call)
 * [Adobe Journey Optimizer驗證參考](https://developer.adobe.com/journey-optimizer-apis/references/authentication)
 
 ## 將Adobe Journey Optimizer MCP連線至Workfront Fusion {#connect-adobe-journey-optimizer-mcp-to-workfront-fusion}

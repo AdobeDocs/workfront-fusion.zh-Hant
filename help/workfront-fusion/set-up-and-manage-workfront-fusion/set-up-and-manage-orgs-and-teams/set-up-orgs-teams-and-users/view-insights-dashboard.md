@@ -11,14 +11,18 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '1977'
-ht-degree: 2%
+source-wordcount: '2127'
+ht-degree: 1%
 ---
 # 檢視組織的前瞻分析控制面板
 
 Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、發生延遲的位置，以及您的背景工作集區的運作效率。 這可提供執行磁碟區、佇列深度、集區使用率和案例層級效能的即時可見度。
+
+Insights是Workfront Fusion的預設登陸頁面。 開啟Workfront Fusion時，您進入Insights。 您仍然可以從左側導覽觸及所有其他區域。
+
+<!-- BECKY CHECK ME: The request says Insights is the landing page for all Fusion users. The Access requirements table below says you must be a Workfront Fusion administrator for your organization. Confirm what access requirements should say now, and confirm that the widgets and the Performance widget access rules in this article are unchanged for users who are not administrators. -->
 
 ## 存取權要求
 
@@ -45,7 +49,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
@@ -75,11 +79,11 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 * **組織作業**
 此圖表可讓您檢視組織中使用的作業數目。 您可以選取特定的團隊或案例，並檢視過去一週、一個月或年中的作業。
 * 聯結器的&#x200B;**作業**
-此環圈圖顯示哪些聯結器在過去一週、一個月或一年中執行您組織的大部分作業。 前八個聯結器會個別列出，其餘則群組為&#x200B;**其他**。
+此環圈圖顯示哪些聯結器在過去一週、一個月或一年中執行您組織的大部分作業。 前八個聯結器會個別列出，其餘則群組為**其他**。
 
   若要檢視聯結器的詳細資訊，請將游標停留在圖表的該區段上。 視窗會顯示聯結器的名稱、運算元及其在總操作中的份額。
 * 依團隊的&#x200B;**作業**
-此排名清單顯示過去一週、一個月或一年中執行最多作業的團隊，以及每個團隊在總數中的份額。 若要依團隊篩選其他介面工具集，包括&#x200B;**Webhook佇列**&#x200B;介面工具集，請按一下團隊。
+此排名清單顯示過去一週、一個月或一年中執行最多作業的團隊，以及每個團隊在總數中的份額。 若要依團隊篩選其他介面工具集，包括**Webhook佇列**&#x200B;介面工具集，請按一下團隊。
 * **依作業排名最前的案例**
 此圖表可讓您檢視哪些案例使用最多作業。 您可以選取特定團隊，或檢視過去一天、一週或月的資料。
 * **資料存放區存放區**
@@ -94,7 +98,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
   * Widget的右上角顯示團隊已在其所有資料存放區中配置多少儲存空間（與團隊的儲存空間限制相比）。 例如，「已配置70 MB的500 MB」。 如果團隊沒有限制，Widget只會顯示配置的數量，例如「70 MB已配置」。
   * Widget一次會顯示一個團隊的資料存放區。 若要選擇專案團隊，請使用「資源」標題中的專案團隊選擇器。 當您按一下&#x200B;**團隊作業**&#x200B;介面工具集中的團隊時，也會在此介面工具集中選取該團隊。
-  * 當您捲動時，清單會載入更多資料存放區。 如果團隊沒有資料存放區，Widget會顯示「還沒有資料存放區」。 如果Widget無法載入，則會顯示「無法載入資料存放區儲存空間」。 若要更新Widget，請按一下[重新整理]。**&#x200B;**
+  * 當您捲動時，清單會載入更多資料存放區。 如果團隊沒有資料存放區，Widget會顯示「還沒有資料存放區」。 如果Widget無法載入，則會顯示「無法載入資料存放區儲存空間」。 若要更新Widget，請按一下[重新整理]。****
 
   <!-- BECKY CHECK ME: The request refers to "the team picker in the Resources header", but this article does not describe a Resources section or header. Confirm the exact name and location of that header and picker in the live UI. Also confirm whether the Refresh button in the request is the widget's own Refresh button or the page-level Refresh button described under "Refresh the Insights dashboard", and whether "the top-right corner" is the top-right corner of the widget. -->
 
@@ -150,7 +154,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
 1. 在Fusion中，按一下左側導覽中的&#x200B;**深入分析**。
 
-   「圖示板」隨即開啟。
+   「圖示板」隨即開啟。 當您開啟Workfront Fusion時，深入分析也會自動開啟。
 
 1. 若要檢視特定時間點的資料，請將游標暫留在控制面板上，並將游標調整為您要檢視的時間點。
 
@@ -178,7 +182,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 1. 按一下頁面頂端附近的&#x200B;**報表**&#x200B;索引標籤。
 
    **[!UICONTROL 組織作業]** Widget會開啟篩選為該案例和團隊的頁面，頁面會捲動至Widget。
-   如果您已從頁面移除介面工具集，則會改為顯示警告訊息，其中包含&#x200B;**[!UICONTROL 新增Widget]**&#x200B;按鈕。
+   如果您已從頁面移除介面工具集，則會改為顯示警告訊息，其中包含**[!UICONTROL 新增Widget]**&#x200B;按鈕。
 
 ## 自訂見解儀表板
 
@@ -198,9 +202,21 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
    虛線預留位置與下拉式列顯示卡片將登陸的位置。
 
-您的選擇會依瀏覽器儲存。 在後續發行版本中新增的Widget會自動出現在面板中。
+在後續發行版本中新增的Widget會自動出現在面板中。
 
 如果移除所有Widget，頁面會顯示「此頁面上沒有Widget」訊息。
+
+### 變更背景
+
+「深入分析」控制面板的頂端會顯示「歡迎使用Adobe Workfront Fusion」，後面接著您的名稱，且可以使用八個漸層背景之一。
+
+1. 在左側導覽中，按一下&#x200B;**深入分析** ![深入分析圖示](assets/insights-icon.png)。
+1. 按一下熒幕右上角的&#x200B;**[!UICONTROL 自訂]**。
+1. 在&#x200B;**[!UICONTROL 背景]**&#x200B;區段中，選取您要背景的圖磚。
+
+   背景會立即變更。
+
+您的背景會儲存至您的設定檔，因此在不同工作階段和裝置間會依循您的操作。 每位使用者設定各自的背景，且您的選擇不會變更其他使用者看到的背景。
 
 ## 重新整理見解儀表板
 
@@ -213,9 +229,9 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
 ## 進行見解導覽
 
-第一次開啟「深入分析」儀表板時，歡迎對話方塊可讓您選擇開始導覽或略過導覽。
+第一次開啟「深入分析」儀表板時，歡迎對話方塊可讓您選擇開始導覽或略過導覽。 因為Insights現在是在Workfront Fusion中開啟的第一個頁面，這通常是您看到的第一個頁面。
 
-導覽會以您儲存的順序反白顯示每個Widget，以及標題列中的&#x200B;**[!UICONTROL 自訂]**&#x200B;按鈕和面板、**[!UICONTROL 重新整理]**&#x200B;按鈕和&#x200B;**[!UICONTROL 重播導覽]**&#x200B;按鈕。
+導覽會以您儲存的順序反白顯示每個Widget，以及&#x200B;**[!UICONTROL 自訂]**&#x200B;按鈕和面板，包括背景圖磚、**[!UICONTROL 重新整理]**&#x200B;按鈕和標題列中的&#x200B;**[!UICONTROL 重播導覽]**&#x200B;按鈕。
 
 若要隨時重新開始導覽，請按一下標題列中的導覽資訊圖示![資訊圖示](assets/insights-tour-information.png)。
 
@@ -262,7 +278,7 @@ Fusion Insights儀表板可讓您快速檢視哪些案例的執行最頻繁、�
 
 1. 按一下執行以檢視有關其錯誤的更多詳細資料。
 1. 若要取得錯誤的簡單語言說明，請將游標移至失敗的執行上，然後按一下&#x200B;**[!UICONTROL 說明]**。 如需詳細資訊，請參閱[說明AI](/help/workfront-fusion/manage-scenarios/explain-errors-with-ai.md)的案例錯誤。
-1. 若要重新啟用一或多個在重複失敗後自動停用的案例，請選取執行，然後按一下[啟用]。**&#x200B;**
+1. 若要重新啟用一或多個在重複失敗後自動停用的案例，請選取執行，然後按一下[啟用]。****
 
    >[!NOTE]
    >

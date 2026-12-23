@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 82%
+source-wordcount: '914'
+ht-degree: 79%
 ---
 # 導覽 Adobe Workfront Fusion
 
@@ -24,8 +24,8 @@ ht-degree: 82%
 
 | 區域 | 說明 | 如需詳細資訊，請參閱 |
 | --- | --- | --- |
-| 組織概觀<br> ![組織圖示](assets/org-icon.png) | 在這裡可以看到關於您的 Fusion 組織的資訊。 您可以檢視此組織中由情境執行的作業數量，以及使用中情境的清單。 您也可以檢視此組織的團隊、使用者和環境的清單。<br>目前選取的組織會顯示在此圖示上方。 | [組織與團隊](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
-| 深入分析<br> ![深入分析圖示](assets/insights-icon.png) | 在這裡，您可以看到組織執行量度的控制面板，例如哪些案例執行最多、延遲發生在哪裡，以及工作者集區的運作效率。 | [檢視組織的深入分析儀表板](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| 深入分析<br> ![深入分析圖示](assets/insights-icon.png) | 深入分析是您開啟Workfront Fusion時開啟的頁面。 在這裡，您可以看到組織執行量度的控制面板，例如哪些案例執行最多、延遲發生在哪裡，以及工作者集區的運作效率。 | [檢視組織的深入分析儀表板](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| 組織概觀<br> ![組織圖示](assets/org-icon.png) | 在這裡可以看到關於您的 Fusion 組織的資訊。 您可以檢視此組織中由情境執行的作業數量，以及使用中情境的清單。 您也可以檢視此組織的團隊、使用者和環境的清單。<br>目前選取的組織會顯示在左側導覽的頂端，位於「深入分析」圖示的上方。 | [組織與團隊](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | 團隊概觀<br> ![團隊圖示](assets/team-icon.png) | 在這裡，您可以看到關於 Fusion 團隊的資訊，例如此團隊中由情境執行的作業數量，以及使用中情境的清單。 您也可以檢視及管理此團隊的使用者。 檢視團隊時，您可以從本頁面頂端的下拉式選單中選取不同的團隊。<br>目前選取的團隊會顯示在此圖示上方。<br>您可能需要先建立團隊，才能看到團隊概觀或這篇文章列出的任何團隊區段。 | [組織與團隊](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | 情境<br> ![情境圖示](assets/scenarios-icon.png) | Fusion 中的情境代表自動化的工作流程。 例如，一個情境可以監視傳入的 Workfront 請求並將其轉換成專案，而另一個情境可以產生影像、將影像上傳給文件提供者，以及將核准任務新增至 Workfront。 您在 Fusion 中的大部分工作是設定和管理各個情境。 在「情境」區域中，您可以檢視及組織團隊的情境清單、選取個別情境進行檢視或修改，或者開始建立新情境。 | [情境概觀](/help/workfront-fusion/get-started-with-fusion/understand-fusion/scenario-overview.md) |
 | 範本<br> ![範本圖示](assets/templates-icon.png) | 範本是預先建立的情境，而您可以針對自己的使用案例進行設定。 在這裡，您可以看到 Workfront Fusion 提供的公開情境，以及您的團隊建立的範本。 | [建立和管理範本：文章索引](/help/workfront-fusion/create-and-manage-templates/create-manage-templates-toc.md) |

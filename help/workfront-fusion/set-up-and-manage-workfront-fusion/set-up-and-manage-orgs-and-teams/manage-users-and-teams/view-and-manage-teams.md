@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: f9cdbcf936fc6b022f6513f47b9b377424731419
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '323'
-ht-degree: 32%
+source-wordcount: '315'
+ht-degree: 33%
 ---
 # 檢視和管理團隊
 
@@ -66,14 +66,14 @@ ht-degree: 32%
  </tbody> 
 </table>
 
-若要詳細了解此表格中的資訊，請參閱[&#128279;](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求。
+若要詳細了解此表格中的資訊，請參閱](/help/workfront-fusion/references/licenses-and-roles/access-level-requirements-in-documentation.md)文件中的存取權要求[。
 
 +++
 
 ## 從團隊區域檢視和管理團隊
 
-1. 在左側導覽畫面左上角按一下&#x200B;**組織概觀**。
-1. 選取&#x200B;**團隊**&#x200B;索引標籤。
+1. 在左側導覽列中，按一下&#x200B;**組織概覽**。
+1. Select **團隊**&#x200B;索引標籤。
 
    「專案團隊」清單隨即開啟。
 
